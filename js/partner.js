@@ -217,7 +217,7 @@ function submitForm(firstName, lastName, email, phone, message) {
     const fullPhone = phone ? `${phoneCountry}${phone}` : '';
 
     // URL de submit real (del index.html descargado de Zoho Forms)
-    const ZOHO_ACTION = 'https://forms.zohopublic.com/rodrtailergm1/form/ARCFORM/formperma/pc7O7Ffa-tzF1gtDxGy8KYwLUaRREggpMoofw0wE0XA/htmlRecords/submit';
+    const ZOHO_ACTION = 'https://forms.zohopublic.com/rodrigochacon2064gm1/form/ARCForm/formperma/80LmCXh2_r-4rb8NLyNVKmFFvIB7cTRb-IPNhRhzn3s/htmlRecords/submit';
 
     // Nombres de campo EXACTOS que Zoho espera
     const fields = {

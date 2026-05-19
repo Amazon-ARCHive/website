@@ -59,6 +59,10 @@ body {
   .partner-hero__img, .partner-hero {
     height: 150px;
   }
+  .partner-hero__content {
+    align-items: center;
+    justify-content: space-around;
+  }
 }
 
 /*LINK ALBUM*/

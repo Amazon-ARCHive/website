@@ -11,58 +11,93 @@ body {
     line-height: 1.6;
 }
 
+/* Team Hero and Values Wrapper - Unified Gradient */
+.team-hero-values-wrapper {
+        background: linear-gradient(180deg, #073b5b 0%, #437dab 30%, #67a5d6 65%, #ffffff 100%);
+}
+
 /* LINK HERO */
 .team-hero {
-    padding: 4rem 2rem;
-    background: linear-gradient(to bottom, #ededeb, #d7c5a8);
+    padding: 3rem;
+    background: transparent;
+    position: relative;
+    overflow: hidden;
 }
 
 .team-hero-container {
-    max-width: 1200px;
+    max-width: 1300px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 4rem;
     align-items: center;
+    position: relative;
+    z-index: 1;
 }
 
 .team-hero-content {
-    padding-right: 2rem;
+    padding-right: 1rem;
 }
 
 .team-hero-title {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 1.8rem;
-    font-weight: bold;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
     color: #ff6633;
-    line-height: 1.3;
-    margin-bottom: 1.5rem;
-    letter-spacing: -0.02em;
+    line-height: 1.25;
+    margin-bottom: 1.8rem;
+    letter-spacing: -0.015em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+    animation: fadeInUp 0.8s ease;
 }
 
 .team-hero-description {
-    font-size: 1rem;
-    color: #555;
-    line-height: 1.7;
+    font-size: 1.05rem;
+    color: #f6f6f6;
+    line-height: 1.85;
     font-weight: 500;
+    max-width: 500px;
+    animation: fadeInUp 0.8s ease 0.2s backwards;
 }
 
 .team-hero-image-wrapper {
     display: flex;
     justify-content: center;
+    animation: fadeInUp 0.8s ease 0.3s backwards;
 }
 
 .team-hero-image {
     width: 100%;
     height: auto;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    border-radius: 4px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(14, 122, 110, 0.2);
+    border-radius: 8px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.team-hero-image:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(14, 122, 110, 0.3);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 767px) {
+    .team-hero {
+        padding: 2.5rem 1.5rem;
+    }
+
     .team-hero-container {
         grid-template-columns: 1fr;
-        gap: 2rem;
+        gap: 2.5rem;
     }
 
     .team-hero-content {
@@ -70,13 +105,176 @@ body {
     }
 
     .team-hero-title {
-        font-size: 1.2rem;
+        font-size: 1.8rem;
+        margin-bottom: 1.2rem;
     }
 
     .team-hero-description {
-        font-size: 0.95rem;
+        font-size: 1rem;
+        line-height: 1.7;
     }
 }
+
+/* ===== TEAM VALUES SECTION ===== */
+.team-values-section {
+    padding: 2rem;
+    background: transparent;
+}
+
+.team-values-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-values-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: rgb(203 0 0);
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.team-values-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.team-values-text {
+    font-size: 1.05rem;
+    color: white;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    font-weight: 500;
+}
+
+.team-values-text strong {
+    color: #012169;
+    font-weight: 600;
+}
+
+.team-values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.8rem;
+    margin-top: 1rem;
+}
+
+.team-value-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(1, 33, 105, 0.08);
+    border-left: 4px solid #012169;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.team-value-card:hover {
+    box-shadow: 0 6px 24px rgba(1, 33, 105, 0.15);
+    transform: translateY(-4px);
+    border-left-color: #a70a0a;
+}
+
+.value-card-title {
+    font-size: 1.2rem;
+    color: #012169;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    position: relative;
+}
+
+.value-card-title i.dropdown__arrow {
+    display: none;
+}
+
+.value-card-desc {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+@media (max-width: 1024px) {
+    .team-values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .team-values-title {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .team-values-section {
+        padding: 1.5rem;
+    }
+    
+    .team-values-grid {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+    
+    .team-values-title {
+        font-size: 1.6rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .team-values-text {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+    
+    .team-value-card {
+        padding: 1.5rem;
+        cursor: pointer;
+        position: relative;
+    }
+    
+    .value-card-desc {
+        max-height: 500px;
+        overflow: hidden;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+        opacity: 1;
+    }
+    
+    .value-card-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0;
+    }
+    
+    .team-value-card.collapsed .value-card-desc {
+        max-height: 0;
+        opacity: 0;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .value-card-title i.dropdown__arrow {
+        font-size: 1.2rem;
+        transition: transform 0.3s ease;
+        color: #012169;
+        display: inline-block;
+        flex-shrink: 0;
+        margin-left: 0.5rem;
+    }
+    
+    .team-value-card.collapsed .value-card-title i.dropdown__arrow {
+        transform: rotate(-90deg);
+    }
+}
+
+/* ===== END TEAM VALUES SECTION ===== */
 
 /* LINK TEAM */
 .team-grid-section {
