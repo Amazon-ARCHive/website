@@ -65,6 +65,12 @@ async function loadNavbar() {
   document.addEventListener('touchmove', (e) => {
     if (!navMenu) return;
 
+    // No procesar swipe si está tocando el mapa o elemento interactivo
+    const mapElement = document.getElementById('map');
+    if (mapElement && mapElement.contains(e.target)) {
+      return;
+    }
+
     const touchCurrentX = e.touches[0].clientX;
     const touchCurrentY = e.touches[0].clientY;
     const diffX = touchStartX - touchCurrentX;

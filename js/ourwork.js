@@ -1,5 +1,18 @@
 let mapInstance = null;
-const defaultMapView = { lat: 15, lng: -60, zoom: 2.5 }; // Store default view
+
+// Determine default view based on screen size
+function getDefaultMapView() {
+  const isMobile = window.innerWidth <= 768;
+  if (isMobile) {
+    // Mobile: focused on Latin America
+    return { lat: -3, lng: -64, zoom: 2.45 };
+  } else {
+    // Desktop: global view
+    return { lat: 15, lng: -60, zoom: 2.5 };
+  }
+}
+
+const defaultMapView = getDefaultMapView();
 
 function initMap() {
   // Wait for Leaflet to be available
@@ -57,7 +70,7 @@ function initMap() {
         // Add popup with content
         marker.bindPopup(popupContent, {
           closeButton: true,
-          maxWidth: 300,
+          maxWidth: 220,
           className: 'custom-popup'
         });
 

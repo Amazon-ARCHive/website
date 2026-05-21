@@ -13,7 +13,7 @@ body {
 
 /* Team Hero and Values Wrapper - Unified Gradient */
 .team-hero-values-wrapper {
-        background: linear-gradient(180deg, #073b5b 0%, #437dab 30%, #67a5d6 65%, #ffffff 100%);
+    background: linear-gradient(180deg, #192227 0%, #494f52 30%, #6f777b 65%, #ffffff 100%);
 }
 
 /* LINK HERO */
@@ -40,9 +40,9 @@ body {
 }
 
 .team-hero-title {
-    font-family: 'Georgia', 'Times New Roman', serif;
+    font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 2.5rem;
-    font-weight: 900;
+    font-weight: 400;
     color: #ff6633;
     line-height: 1.25;
     margin-bottom: 1.8rem;
@@ -119,6 +119,7 @@ body {
 .team-values-section {
     padding: 2rem;
     background: transparent;
+    padding-top: 0;
 }
 
 .team-values-container {
@@ -127,13 +128,12 @@ body {
 }
 
 .team-values-title {
-    font-family: 'Georgia', 'Times New Roman', serif;
+    font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 2.5rem;
-    font-weight: 900;
-    color: rgb(203 0 0);
+    font-weight: 400;
+    color: #ff6633;
     text-align: center;
     margin-bottom: 0.5rem;
-    font-weight: 600;
     letter-spacing: -0.01em;
 }
 
@@ -150,11 +150,11 @@ body {
     text-align: center;
     max-width: 900px;
     margin: 0 auto;
-    font-weight: 500;
+    font-weight: 400;
 }
 
 .team-values-text strong {
-    color: #012169;
+    color: #131a6b;
     font-weight: 600;
 }
 
@@ -170,7 +170,7 @@ body {
     padding: 2rem;
     border-radius: 8px;
     box-shadow: 0 2px 12px rgba(1, 33, 105, 0.08);
-    border-left: 4px solid #012169;
+    border-left: 4px solid #14505c;
     transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
@@ -179,12 +179,12 @@ body {
 .team-value-card:hover {
     box-shadow: 0 6px 24px rgba(1, 33, 105, 0.15);
     transform: translateY(-4px);
-    border-left-color: #a70a0a;
+    border-left-color: #ff6633;
 }
 
 .value-card-title {
     font-size: 1.2rem;
-    color: #012169;
+    color: #14505c;
     margin-bottom: 1rem;
     font-weight: 600;
     line-height: 1.4;
@@ -226,11 +226,13 @@ body {
     .team-values-title {
         font-size: 1.6rem;
         margin-bottom: 0.6rem;
+        text-align: left;
     }
     
     .team-values-text {
         font-size: 1rem;
         line-height: 1.7;
+        text-align: left;
     }
     
     .team-value-card {
@@ -271,6 +273,10 @@ body {
     
     .team-value-card.collapsed .value-card-title i.dropdown__arrow {
         transform: rotate(-90deg);
+    }
+
+    .team-hero-values-wrapper {
+        background: linear-gradient(180deg, #192227 0%, #444a4d 30%, #50585c 65%, #ffffff 100%);
     }
 }
 

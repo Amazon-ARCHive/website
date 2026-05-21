@@ -271,13 +271,18 @@ function showSuccessMessage() {
     modalContent.className = 'modal-content';
     modalContent.innerHTML = `
         <div class="modal-icon">✓</div>
-        <h2 class="modal-title" data-i18n="pages_partner.modal_title">Thank You!</h2>
-        <p class="modal-message" data-i18n="pages_partner.modal_message">Your message has been sent successfully. We will get back to you as soon as possible.</p>
-        <button class="modal-button" onclick="closeSuccessModal()" data-i18n="pages_partner.modal_button">Close</button>
+        <h2 class="modal-title" data-i18n="modal.title">Thank You!</h2>
+        <p class="modal-message" data-i18n="modal.message">Your message has been sent successfully. We will get back to you as soon as possible.</p>
+        <button class="modal-button" onclick="closeSuccessModal()" data-i18n="modal.button">Close</button>
     `;
 
     overlay.appendChild(modalContent);
     document.body.appendChild(overlay);
+
+    // Aplicar traducciones al modal (i18n)
+    if (window.i18n && window.i18n.reapply) {
+        window.i18n.reapply();
+    }
 
     // Auto-cerrar después de 6 segundos
     setTimeout(() => {
