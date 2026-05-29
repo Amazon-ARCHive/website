@@ -292,6 +292,7 @@ body {
 }
 
 .team-grid-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 2rem;
     color: #437172;
     text-align: center;

@@ -29,14 +29,7 @@
     const saved = localStorage.getItem('i18n_lang');
     if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
 
-    // 2. ¿El navegador habla uno de nuestros idiomas?
-    const browserLangs = navigator.languages || [navigator.language || ''];
-    for (const bl of browserLangs) {
-      const code = bl.slice(0, 2).toLowerCase();
-      if (SUPPORTED_LANGS.includes(code)) return code;
-    }
-
-    // 3. Siempre inglés por defecto
+    // 2. Siempre inglés por defecto (no detectar idioma del navegador)
     return DEFAULT_LANG;
   }
 
