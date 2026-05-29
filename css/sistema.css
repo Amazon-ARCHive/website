@@ -578,9 +578,14 @@ body {
   .media-card-bg {
     padding: 15px;
   }
+
   .media-card-title {
-    font-size: 14px;
+    font-size: 12px;
     margin: 0;
+  }
+
+  .media-card-meta {
+    font-size: 10px;
   }
 
   .media-card-content {
@@ -601,4 +606,5 @@ body {
     padding: 0px;
   }
 }
+
 
