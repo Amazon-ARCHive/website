@@ -5,10 +5,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const infoItems = document.querySelectorAll('.album-info-item');
 
     const imagePaths = [
-        'assets/Images-Media2/Album1.png',
-        'assets/Images-Media2/Album2.png',
-        'assets/Images-Media2/Album3.jpg',
-        'assets/Images-Media2/Album4.png'
+        'assets/about_page/Album1.png',
+        'assets/about_page/Album2.png',
+        'assets/about_page/Album3.jpg',
+        'assets/about_page/Album4.png'
     ];
 
     if (thumbs.length > 0 && mainImg) {
