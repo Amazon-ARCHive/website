@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'dashboard.badge1',
       tags: ['dashboard.tag1a', 'dashboard.tag1b', 'dashboard.tag1c'],
       desc: 'dashboard.desc1',
-      image: 'assets/Images-Media/dashboard1.jpg',
+      image: 'assets/main_page/dashboard1.jpg',
       gradFrom: '#962323', gradTo: '#a93226',
       link: 'https://usfq.shinyapps.io/Malaria_Ecuador/'
     },
@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'dashboard.badge2',
       tags: ['dashboard.tag2a', 'dashboard.tag2b', 'dashboard.tag2c'],
       desc: 'dashboard.desc2',
-      image: 'assets/Images-Media/dashboard2.jpg',
+      image: 'assets/main_page/dashboard2.jpg',
       gradFrom: '#1a3f6e', gradTo: '#2471a3',
       link: 'https://experience.arcgis.com/experience/779365e587f34fb3b2f2e11e024c5974/page/Inicio/'
     },
@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'dashboard.badge3',
       tags: ['dashboard.tag3a', 'dashboard.tag3b', 'dashboard.tag3c'],
       desc: 'dashboard.desc3',
-      image: 'assets/Images-Media/dashboard3.jpg',
+      image: 'assets/main_page/dashboard3.jpg',
       gradFrom: '#2c3e50', gradTo: '#4a6fa5',
       link: 'pages/ourwork/data.html'
     },
@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'dashboard.badge4',
       tags: ['dashboard.tag4a', 'dashboard.tag4b', 'dashboard.tag4c'],
       desc: 'dashboard.desc4',
-      image: 'assets/Images-Media/dashboard1.jpg',
+      image: 'assets/main_page/dashboard1.jpg',
       gradFrom: '#154360', gradTo: '#1f618d',
       link: 'pages/ourwork/data.html'
     },
@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'dashboard.badge5',
       tags: ['dashboard.tag5a', 'dashboard.tag5b', 'dashboard.tag5c'],
       desc: 'dashboard.desc5',
-      image: 'assets/Images-Media/dashboard1.jpg',
+      image: 'assets/main_page/dashboard1.jpg',
       gradFrom: '#1a4a2e', gradTo: '#1e8449',
       link: 'pages/ourwork/data.html'
     }
