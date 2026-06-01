@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELIMINAR - Amazon Research Consortium for Climate Change and One Health</title>
+    <script>
+      const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+      const base = document.createElement("base");
+      if (isLocal) {
+        base.href = "/";
+      } else {
+        const match = location.pathname.match(/^(\/[^/]+\/)/);
+        base.href = match ? match[1] : "/";
+      }
+      document.head.prepend(base);
+    </script>
+    <script src="js/i18n.js"></script>
+    <link rel="stylesheet" href="css/projects/eliminar.css" />
+    <link rel="icon" href="assets/icon_web.png" type="image/png" />
+</head>
+<body>
+    <!-- LINK Navbar -->
+    <div id="navbar"></div>
+    <script src="js/components/navbar.js"></script>
+
+    <!-- SECTION PROJECT CONTENT -->
+    
+    <!-- LINK Title Banner -->
+    <section class="project-banner">
+        <img class="project-banner-image" src="assets\projects\eliminar_page\eliminarBanner.gif"/>
+        <div class="project-banner-content">
+            <h1>Environmentally Linking Molecular Informatics and Network Analytics to Reduce Malaria (ELIMINAR Malaria)</h1>
+        </div>
+    </section>
+
+    <!-- LINK Main Content -->
+    <div class="project-container">
+        
+        <!-- LINK Left Sidebar -->
+        <aside class="project-sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-label"><i class="fa-solid fa-building"></i> Funding</div>
+                <div class="sidebar-value">National Institutes of Health</div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label"><i class="fa-solid fa-calendar"></i> Date</div>
+                <div class="sidebar-value">Jun 2024 – May 2028</div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label"><i class="fa-solid fa-map-marker-alt"></i> Project Site(s)</div>
+                <div class="sidebar-value">
+                    <ul>
+                        <li>Peru</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label"><i class="fa-solid fa-users"></i> Collaborators</div>
+                <div class="sidebar-value">
+                    <ul>
+                        <li>Universidad Peruana Cayetano Heredia, Peru</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- LINK Right Main Content -->
+        <main class="project-content">
+
+            <!-- LINK Objectives -->
+            <section class="content-section">
+                <h2 class="section-title">OBJECTIVES</h2>
+                <p class="objectives-intro">
+                    ELIMINAR Malaria is motivated by the need to understand how climate and environmental change shape human mobility, and how human mobility shapes malaria diffusion. For example, temporary labor migration in the Amazon is driven by people’s lack of economic opportunities or access to the formal financial sector. To mitigate financial risk, individuals will travel between communities where they have socioeconomic, occupational, or relational ties to work in a variety of environmentally-linked trades, such as logging, mining, or fishing. However, individuals working in these settings are at increased risk of malaria, and, when infected, they often bring infections home with them, causing local outbreaks. As a result, the relationship between the environment and transmission is inextricably linked to human movement. Therefore, to prevent outbreaks, it is necessary to understand 1) when, where, and how environmental changes influences human mobility; 2) the social and community network ties that connect individuals to the settings in which these environmental changes occur, and 3) how human mobility leads to malaria parasite mobility. This project will develop novel survey instruments and statistical tools to begin answering these questions by linking hydrometeorological, land use/land use change, community mobility, and malaria genomic data to understand how environmental change influences mobility, and how mobility influences parasite diffusion.
+                </p>
+            </section>
+
+            <!-- LINK More Information (Mobile) -->
+            <section class="content-section content-section--mobile-only">
+                <button type="button" class="section-toggle" id="more-info-toggle">
+                    <h2 class="section-title">MORE INFORMATION</h2>
+                    <i class="fa-solid fa-chevron-down section-toggle-icon" aria-hidden="true"></i>
+                </button>
+                <div class="section-toggle-content" id="more-info-content">
+                    <!-- Mobile Sidebar Content -->
+                    <div class="sidebar-mobile">
+                        <div class="sidebar-section">
+                            <div class="sidebar-label"><i class="fa-solid fa-building"></i> Funding</div>
+                            <div class="sidebar-value">National Institutes of Health</div>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <div class="sidebar-label"><i class="fa-solid fa-calendar"></i> Date</div>
+                            <div class="sidebar-value">Jun 2024 – May 2028</div>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <div class="sidebar-label"><i class="fa-solid fa-map-marker-alt"></i> Project Site(s)</div>
+                            <div class="sidebar-value">
+                                <ul>
+                                    <li>Peru</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <div class="sidebar-label"><i class="fa-solid fa-users"></i> Collaborators</div>
+                            <div class="sidebar-value">
+                                <ul>
+                                    <li>Universidad Peruana Cayetano Heredia, Peru</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Video Player - KEEP OUTSIDE DROPDOWN -->
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- !SECTION Footer -->
+    <!--LINK Footer -->
+    <div id="footer"></div>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/scroll-to-top.js"></script>
+    <script src="js/projects/malaria.js" defer></script>
+</body>
+</html>

@@ -60,6 +60,7 @@ body {
 }
 
 .project-banner h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
   font-size: clamp(18px, 1.55vw, 24px);
   font-weight: 700;
   line-height: 1.35;
@@ -311,6 +312,7 @@ body {
 }
 
 .media-card-title-link {
+  font-family: Georgia, "Times New Roman", Times, serif;
   color: inherit;
   text-decoration: none;
 }
@@ -443,6 +445,7 @@ body {
   color: rgba(255, 255, 255, 0.8);
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  font-weight: 600;
 }
 
 /* ────────────────────────────────────
