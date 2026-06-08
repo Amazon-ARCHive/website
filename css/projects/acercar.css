@@ -12,61 +12,41 @@ body {
 }
 
 /* LINK 1. TITLE BANNER WITH BACKGROUND IMAGE*/
+/* NUEVO BANNER - GIF pequeño arriba, título abajo, fondo blanco */
 .project-banner {
-  position: relative;
-  width: 100%;
-  min-height: 400px;
   display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding: 0 70px 45px;
-  margin-bottom: 50px;
-  overflow: hidden;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+  background-color: #ffffff;
 }
 
 .project-banner-image {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  position: static;
   width: 100%;
-  height: 100%;
-  object-position: center;
-  z-index: 0;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0;
 }
 
 .project-banner::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 0;
+  display: none;
 }
 
 .project-banner-content {
-  position: relative;
-  z-index: 2;
+  position: static;
   background-color: #2E7D6B;
-  padding: 30px 45px;
+  padding: 20px 30px;
   text-align: center;
   width: 100%;
-  max-width: 1680px;
-  border-radius: 0;
-  box-shadow: none;
 }
 
 .project-banner h1 {
-  font-family: Georgia, "Times New Roman", Times, serif;
-  font-size: clamp(18px, 1.55vw, 24px);
-  font-weight: 700;
-  line-height: 1.35;
-  letter-spacing: 0;
+  font-size: clamp(14px, 1.3vw, 20px);
   color: white;
-  margin: 0;
-  white-space: nowrap;
+  white-space: normal;
+  font-weight: 700;
 }
 
 /* LINK 2. TWO-COLUMN LAYOUT*/
@@ -75,7 +55,9 @@ body {
   gap: 40px;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 30px 0px 30px;
+  padding: 30px 30px 0px 30px; /* padding top para que sidebar arranque arriba */
+  align-items: stretch;
+  
 }
 
 /* LINK 3. LEFT SIDEBAR (~30%) */
@@ -84,7 +66,6 @@ body {
   background-color: #ebeaea;
   padding: 25px;
   border-radius: 4px;
-  height: fit-content;
 }
 
 .sidebar-section {
@@ -517,35 +498,9 @@ body {
    RESPONSIVE
    ──────────────────────────────────── */
 @media (max-width: 768px) {
-  .project-container {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .project-sidebar {
-    flex: 1;
-  }
-
-  .project-content {
-    flex: 1;
-  }
 
   .media-grid {
     grid-template-columns: 1fr;
-  }
-
-  .project-banner {
-    min-height: 320px;
-    padding: 0 30px 30px;
-  }
-
-  .project-banner-content {
-    padding: 25px 30px;
-  }
-
-  .project-banner h1 {
-    font-size: 22px;
-    white-space: normal;
   }
 
   .section-title {
@@ -563,7 +518,7 @@ body {
   .project-banner {
     min-height: 270px;
     margin-bottom: 30px;
-    padding: 0 20px 22px;
+    padding: 10px 0px;
   }
 
   .project-banner-content {

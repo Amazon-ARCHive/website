@@ -6,8 +6,6 @@ async function loadNavbar() {
     'assets/fontawesome/css/fontawesome.css',
     'assets/fontawesome/css/brands.css',
     'assets/fontawesome/css/solid.css',
-    'assets/fontawesome/css/sharp-thin.css',
-    'assets/fontawesome/css/sharp-duotone-thin.css',
   ];
   faFiles.forEach(file => {
     const link = document.createElement('link');

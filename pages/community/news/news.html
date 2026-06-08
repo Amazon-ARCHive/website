@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - Amazon Research Consortium for Climate Change and One Health</title>
+    <script>
+        const base = document.createElement("base");
+        const match = window.location.pathname.match(/^(\/[^/]+\/)/);
+        base.href = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+            ? "/"
+            : match ? match[1] : "/";
+        document.head.prepend(base);
+    </script>
+    <script src="/js/i18n.js"></script>
+    <link rel="stylesheet" href="/pages/community/news/news.css">
+    <link rel="icon" href="/assets/icon_web.png" type="image/png" />
+</head>
+<body>
+    <!-- Navbar -->
+    <div id="navbar"></div>
+    <script src="/js/components/navbar.js"></script>
+
+    <!-- LINK Hero Section -->
+    <div class="hero-section">
+      <img
+        src="/assets/news_page/newsBanner.gif"
+        class="hero-image"
+      />
+      <div class="hero-overlay"></div>
+      <h1 class="hero-text" data-i18n="">News & Project Updates</h1>
+    </div>
+
+    <!-- Featured News Section -->
+    <section class="featured-news">
+        <h2 data-i18n="pages_news.h21" class="featured-news-heading">Featured News</h2>
+        <div class="featured-news-divider"></div>
+
+        <div class="news-grid">
+            <!-- Card 1 -->
+            <a href="https://today.duke.edu/2023/03/defunding-prevention-and-climate-change-drive-rebound-malaria-peru" class="news-card">
+                <div class="news-card-bg">
+                    <img src="/assets/news_page/feature1.jpg" alt="Malaria Prevention" loading="lazy" />
+                </div>
+                <div class="news-card-overlay"></div>
+                <div class="news-card-content">
+                    <h3 data-i18n="pages_news.h31" class="news-card-title">Defunding Prevention And Climate Change Drive Rebound Of Malaria In Peru</h3>
+                    <p data-i18n="pages_news.p1" class="news-card-meta">MARCH 21, 2023 | DUKE TODAY</p>
+                </div>
+            </a>
+
+            <!-- Card 2 -->
+            <a href="https://today.duke.edu/2018/04/how-duke-researchers-built-community-trust-change-policy-peruvian-amazon" class="news-card">
+                <div class="news-card-bg">
+                    <img src="/assets/news_page/feature2.jpg" alt="Community Trust" loading="lazy" />
+                </div>
+                <div class="news-card-overlay"></div>
+                <div class="news-card-content">
+                    <h3 data-i18n="pages_news.h32" class="news-card-title">How Duke Researchers Built Community Trust To Change Policy In The Peruvian Amazon</h3>
+                    <p data-i18n="pages_news.p2" class="news-card-meta">APRIL 20, 2018 | DUKE TODAY</p>
+                </div>
+            </a>
+
+            <!-- Card 3 -->
+            <a href="https://gpm.nasa.gov/applications/health/using-satellites-predict-malaria-outbreaks" class="news-card">
+                <div class="news-card-bg">
+                    <img src="/assets/news_page/feature3.jpg" alt="Satellite Prediction" loading="lazy" />
+                </div>
+                <div class="news-card-overlay"></div>
+                <div class="news-card-content">
+                    <h3 data-i18n="pages_news.h33" class="news-card-title">Using Satellites To Predict Malaria Outbreaks</h3>
+                    <p data-i18n="pages_news.p3" class="news-card-meta">SEPTEMBER 15, 2017 | NASA GLOBAL PRECIPITATION MEASUREMENT</p>
+                </div>
+            </a>
+
+            <!-- Card 4 -->
+            <a href="https://www.nature.com/articles/nature.2016.19999" class="news-card">
+                <div class="news-card-bg">
+                    <img src="/assets/news_page/feature4.jpg" alt="Gold Rush" loading="lazy" />
+                </div>
+                <div class="news-card-overlay"></div>
+                <div class="news-card-content">
+                    <h3 data-i18n="pages_news.h34" class="news-card-title">Peru's Gold Rush Prompts Public-Health Emergency</h3>
+                    <p data-i18n="pages_news.p4" class="news-card-meta">JUNE 1, 2016 | NATURE</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- More News Section -->
+    <section class="more-news">
+        <h2 data-i18n="pages_news.h22" class="more-news-heading">More News</h2>
+        <div class="more-news-divider"></div>
+
+        <div class="more-news-grid">
+            <!-- Item 1 -->
+            <a href="https://globalhealth.duke.edu/news/7-places-see-dukes-legacy-global-impact" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news1.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h35" class="more-news-title">7 Places to See Duke’s Legacy of Global Impact</h3>
+                    <p data-i18n="pages_news.p5" class="more-news-meta">JANUARY 23, 2024 | DUKE GLOBAL HEALTH INSTITUTE</p>
+                </div>
+            </a>
+
+            <!-- Item 2 -->
+            <a href="https://globalhealth.duke.edu/news/traveling-work-peruvian-migrants-sometimes-find-malaria" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news2.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h36" class="more-news-title">Traveling for Work, Peruvian Migrants Sometimes Find Malaria</h3>
+                    <p data-i18n="pages_news.p6" class="more-news-meta">DECEMBER 27, 2023 | DUKE GLOBAL HEALTH INSTITUTE</p>
+                </div>
+            </a>
+
+            <!-- Item 3 -->
+            <a href="https://nicholas.duke.edu/news/prenatal-exposure-lead-linked-lower-birth-weights-earlier-births-gold-mining-communities" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news3.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h37" class="more-news-title">Prenatal Exposure to Lead Linked to Lower Birth Weights, Earlier Births in Gold Mining Communities</h3>
+                    <p data-i18n="pages_news.p7" class="more-news-meta">OCTOBER 4, 2023 | DUKE NICHOLAS SCHOOL OF THE ENVIRONMENT</p>
+                </div>
+            </a>
+
+            <!-- Item 4 -->
+            <a href="https://appliedsciences.nasa.gov/our-impact/news/how-nasa-helps-fight-mosquitoes-space" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news4.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h38" class="more-news-title">How NASA Helps Fight Mosquitoes from Space</h3>
+                    <p data-i18n="pages_news.p8" class="more-news-meta">JUNE 21, 2023 | NASA EARTH SCIENCE APPLIED SCIENCES</p>
+                </div>
+            </a>
+
+            <!-- Item 5 -->
+            <a href="https://nicholas.duke.edu/news/study-shows-how-boost-early-intervention-climate-related-health-risks" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news5.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h39" class="more-news-title">Study Shows How to Boost Early Intervention for Climate-Related Health Risks</h3>
+                    <p data-i18n="pages_news.p9" class="more-news-meta">NOVEMBER 10, 2022 | DUKE NICHOLAS SCHOOL OF THE ENVIRONMENT</p>
+                </div>
+            </a>
+
+            <!-- Item 6 -->
+            <a href="https://globalhealth.duke.edu/news/eating-wild-game-puts-indigenous-communities-risk-high-lead-exposure" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news6.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h310" class="more-news-title">Eating Wild Game Puts Indigenous Communities at Risk of High Lead Exposure</h3>
+                    <p data-i18n="pages_news.p10" class="more-news-meta">JULY 12, 2022 | DUKE GLOBAL HEALTH INSTITUTE</p>
+                </div>
+            </a>
+
+            <!-- Item 7 -->
+            <a href="https://today.duke.edu/2020/05/gold-mining-mercury-poses-health-threats-miles-downstream" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news7.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h311" class="more-news-title">Gold Mining With Mercury Poses Health Threats for Miles Downstream</h3>
+                    <p data-i18n="pages_news.p11" class="more-news-meta">MAY 28, 2020 | DUKE TODAY</p>
+                </div>
+            </a>
+
+            <!-- Item 8 -->
+            <a href="https://www.npr.org/sections/goatsandsoda/2015/05/19/401970884/theyre-going-door-to-door-in-the-amazon-to-see-why-people-get-sick?utm_campaign=storyshare&utm_source=facebook.com&utm_medium=social&fb_ref=Default" class="more-news-item">
+                <div class="more-news-thumb">
+                    <img src="/assets/news_page/news8.png" alt="News" loading="lazy" />
+                </div>
+                <div class="more-news-info">
+                    <h3 data-i18n="pages_news.h312" class="more-news-title">They're Going Door To Door In The Amazon To See Why People Get Sick</h3>
+                    <p data-i18n="pages_news.p12" class="more-news-meta">MAY 19, 2015 | NPR</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <script src="/js/components/footer.js"></script>
+    <script src="/js/components/scroll-to-top.js"></script>
+    <script src="/pages/community/news/news.js"></script>
+</body>
+</html>
