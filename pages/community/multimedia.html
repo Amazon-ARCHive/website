@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - Amazon Research Consortium for Climate Change and One Health</title>
+    <script>
+      const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+      const base = document.createElement("base");
+      if (isLocal) {
+        base.href = "/";
+      } else {
+        const match = location.pathname.match(/^(\/[^/]+\/)/);
+        base.href = match ? match[1] : "/";
+      }
+      document.head.prepend(base);
+    </script>
+    <script src="js/i18n.js"></script>
+    <link rel="stylesheet" href="css/multimedia.css">
+    <link rel="icon" href="assets/icon_web.png" type="image/png" />
+</head>
+<body>
+    <!-- Navbar -->
+    <div id="navbar"></div>
+    <script src="js/components/navbar.js"></script>
+
+    <!-- LINK Hero Section -->
+    <div class="hero-section">
+      <img
+        src="assets\news_page\newsBanner.gif"
+        class="hero-image"
+      />
+      <div class="hero-overlay"></div>
+      <h1 class="hero-text" data-i18n="">News & Project Updates</h1>
+    </div>
+
+    <!-- See Our Work In Action Section -->
+    <section class="work-in-action">
+        <div class="work-in-action-header">
+            <div class="work-in-action-line"></div>
+            <h2 data-i18n="pages_news.h23" class="work-in-action-title">See Our Work In Action</h2>
+            <div class="work-in-action-line"></div>
+        </div>
+
+        <div class="videos-grid">
+            <!-- Video 1 -->
+            <div class="video-card">
+                <iframe
+                    class="video-embed"
+                    src="https://www.youtube-nocookie.com/embed/c6g2ILL--Rw?si=L2J5PZLmkAhNgOb6"
+                    title="Dispatch from the Field: Peruvian Amazon"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                ></iframe>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="video-card">
+                <div class="video-card-placeholder">
+                    <div class="video-play-btn"></div>
+                </div>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="video-card">
+                <div class="video-card-placeholder">
+                    <div class="video-play-btn"></div>
+                </div>
+            </div>
+
+            <!-- Video 4 -->
+            <div class="video-card">
+                <div class="video-card-placeholder">
+                    <div class="video-play-btn"></div>
+                </div>
+            </div>
+
+            <!-- Video 5 -->
+            <div class="video-card">
+                <div class="video-card-placeholder">
+                    <div class="video-play-btn"></div>
+                </div>
+            </div>
+
+            <!-- Video 6 -->
+            <div class="video-card">
+                <div class="video-card-placeholder">
+                    <div class="video-play-btn"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- News & Project Updates Section -->
+    <section id="news-section" class="project-updates-container">
+      <h2 data-i18n="index.h26" class="section-heading">News & Project Updates</h2>
+      <div class="items-layout">
+        <!-- Card 1 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news1.jpg"
+              alt="ELIMINAR Malaria Project"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a3"
+              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
+              class="update-item__title"
+              >Introducing Our New Project: Effectively Linking Molecular
+              Informatics and Network Analytics to Reduce Malaria
+              (ELIMINAR-Malaria)</a
+            >
+            <p data-i18n="index.p9" class="update-item__date">
+              JUNE 18, 2024 | NEW RESEARCH PROJECT
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news2.jpg"
+              alt="Meteorological Forecast"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a4"
+              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
+              class="update-item__title"
+              >Contributions of Initial Conditions and Meteorological Forecast
+              to Subseasonal-to-Seasonal Hydrological Forecast Skill in Western
+              Tropical South America</a
+            >
+            <p data-i18n="index.p10" class="update-item__date">
+              MAY 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news3.jpg"
+              alt="Climate Impact on Malaria Ecuador"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a5"
+              href="https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000315"
+              class="update-item__title"
+              >Impact of Climate and Land Use/ Land Cover Changes on Malaria
+              Incidence in the Ecuadorian Amazon</a
+            >
+            <p data-i18n="index.p11" class="update-item__date">
+              APRIL 19, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+    </section>
+
+        <!-- News & Project Updates Section -->
+    <section id="news-section" class="project-updates-container">
+      <h2 data-i18n="index.h26" class="section-heading">Student Spotlights: In the Field and Beyond</h2>
+      <div class="items-layout">
+        <!-- Card 1 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news1.jpg"
+              alt="ELIMINAR Malaria Project"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a3"
+              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
+              class="update-item__title"
+              >Introducing Our New Project: Effectively Linking Molecular
+              Informatics and Network Analytics to Reduce Malaria
+              (ELIMINAR-Malaria)</a
+            >
+            <p data-i18n="index.p9" class="update-item__date">
+              JUNE 18, 2024 | NEW RESEARCH PROJECT
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news2.jpg"
+              alt="Meteorological Forecast"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a4"
+              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
+              class="update-item__title"
+              >Contributions of Initial Conditions and Meteorological Forecast
+              to Subseasonal-to-Seasonal Hydrological Forecast Skill in Western
+              Tropical South America</a
+            >
+            <p data-i18n="index.p10" class="update-item__date">
+              MAY 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news3.jpg"
+              alt="Climate Impact on Malaria Ecuador"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a5"
+              href="https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000315"
+              class="update-item__title"
+              >Impact of Climate and Land Use/ Land Cover Changes on Malaria
+              Incidence in the Ecuadorian Amazon</a
+            >
+            <p data-i18n="index.p11" class="update-item__date">
+              APRIL 19, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="update-item">
+          <div class="update-item__image">
+            <img
+              src="assets/Images-Media/news4.jpg"
+              alt="Malaria Response Study Protocol"
+            />
+          </div>
+          <div class="update-item__content">
+            <a
+              data-i18n="index.a6"
+              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
+              class="update-item__title"
+              >Study Protocol: Improving Response to Malaria in the Amazon
+              through Identification of Inter-Community Networks and Human
+              Mobility in Border Regions of Ecuador, Peru, Brazil</a
+            >
+            <p data-i18n="index.p12" class="update-item__date">
+              APRIL 15, 2024 | NEW PUBLICATION
+            </p>
+          </div>
+        </article>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/scroll-to-top.js"></script>
+
+</body>
+</html>
