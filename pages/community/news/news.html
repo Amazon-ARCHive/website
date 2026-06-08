@@ -6,10 +6,9 @@
     <title>News - Amazon Research Consortium for Climate Change and One Health</title>
     <script>
         const base = document.createElement("base");
-        const match = window.location.pathname.match(/^(\/[^/]+\/)/);
-        base.href = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
-            ? "/"
-            : match ? match[1] : "/";
+        const isLocal = window.location.hostname === "localhost" || 
+                        window.location.hostname === "127.0.0.1";
+        base.href = isLocal ? "/" : "/website/";
         document.head.prepend(base);
     </script>
     <script src="/js/i18n.js"></script>
