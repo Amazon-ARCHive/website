@@ -35,7 +35,7 @@ function initMap() {
     opacity: 0.85
   }).addTo(mapInstance);
 
-  fetch('js/data/locations.json')
+  fetch('data/locations.json')
     .then(response => response.json())
     .then(data => {
       const locations = data.locations;
@@ -112,7 +112,7 @@ function resetMap() {
 
 // Function to populate accordion with locations from JSON
 function populateAccordion() {
-  fetch('js/data/locations.json')
+  fetch('data/locations.json')
     .then(response => response.json())
     .then(data => {
       const locations = data.locations;
