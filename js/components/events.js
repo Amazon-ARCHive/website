@@ -6,7 +6,7 @@
 async function loadAndRenderEvents() {
   try {
     // Load events data
-    const response = await fetch('js/data/events.json');
+    const response = await fetch('data/events.json');
     const data = await response.json();
     
     // Render events
