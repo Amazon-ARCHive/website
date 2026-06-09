@@ -1,0 +1,267 @@
+/* ===== Global reset (matches site-wide style) ===== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* LINK Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(30, 29, 29, 0.612) 0%,
+        rgba(36, 35, 35, 0.646) 100%
+    );
+    z-index: 1;
+}
+
+.hero-text {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    z-index: 3;
+    color: #fff;
+    padding: 2.5rem 4rem;
+    margin: 0;
+    line-height: 1.2;
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    height: 160px;
+  }
+  .hero-image {
+    height: 180%;
+  }
+  .hero-text {
+    padding: 2.5rem 2rem;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* ========================
+   Upcoming Events Section
+   ======================== */
+.events {
+  padding: 3rem 4rem 5rem;
+  background: #fff;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.events-divider {
+  border: none;
+  border-top: 2px solid #ccc;
+  margin-bottom: 2.5rem;
+}
+
+.events-title {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 400;
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  color: #14505c;
+  margin-bottom: 0.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #e87722;
+  display: inline-block;
+}
+
+.events-content {
+  margin-top: 2.5rem;
+}
+
+.events-event-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  color: #e87722;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+
+.events-subtitle {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #333;
+  margin-top: 1.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.events-text {
+  font-size: 0.93rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.events-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+
+.events-list li {
+  font-size: 0.93rem;
+  color: #444;
+  line-height: 1.7;
+  padding-left: 1rem;
+}
+
+.events-list li::before {
+  content: "\2013";
+  margin-right: 0.5rem;
+  margin-left: -1rem;
+}
+
+.events-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.9rem 2.2rem;
+  background: #00264a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  border: 2px solid #00264a;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.events-btn:hover {
+  background: transparent;
+  color: #00264a;
+  transform: translateY(-2px);
+}
+
+/* Events responsive */
+@media (max-width: 768px) {
+  .events {
+    padding: 2rem 1.5rem 3rem;
+  }
+}
+
+/* LINK CONNECT */
+.team-connect-banner {
+    position: relative;
+    padding: 6rem 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    overflow: hidden;
+    height: 300px;
+}
+
+.team-connect-banner-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.team-connect-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.47);
+    z-index: 1;
+}
+
+.team-connect-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-connect-title {
+    font-family: "Georgia", serif;
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    font-weight: normal;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.team-connect-btn {
+    display: inline-block;
+    background-color: #002b66;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1rem 2.5rem;
+    font-size: 0.95rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    transition: background-color 0.3s ease;
+}
+
+.team-connect-btn:hover {
+    background-color: #001f4d;
+}
+
+/* Responsive banner */
+@media (max-width: 767px) {
+    .team-connect-banner {
+        padding: 4rem 1.5rem;
+        height: 200px;
+        
+    }
+    .team-connect-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    .team-connect-btn {
+        padding: 0.8rem 2rem;
+    }
+}

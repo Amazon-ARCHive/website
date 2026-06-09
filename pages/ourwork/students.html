@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Opportunities - Amazon Research Consortium for Climate Change and One Health</title>
+    <script>
+      const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+      const base = document.createElement("base");
+      if (isLocal) {
+        base.href = "/";
+      } else {
+        const match = location.pathname.match(/^(\/[^/]+\/)/);
+        base.href = match ? match[1] : "/";
+      }
+      document.head.prepend(base);
+    </script>
+    <script src="js/i18n.js"></script>
+    <link rel="stylesheet" href="css/pages/work/students.css">
+    <link rel="icon" href="assets/icon_web.png" type="image/png" />
+</head>
+<body>
+    <!-- Navbar -->
+    <div id="navbar"></div>
+    <script src="js/components/navbar.js"></script>
+
+    <!-- LINK Hero Section -->
+    <div class="hero-section">
+      <img
+        src="assets\news_page\newsBanner.gif"
+        class="hero-image"
+      />
+      <div class="hero-overlay"></div>
+      <h1 class="hero-text" data-i18n="">News & Project Updates</h1>
+    </div>
+
+    <section class="training-section">
+        <div class="training-left">
+            <h2 class="training-title">Training the Next Generation of Researchers</h2>
+            <img src="assets/multimedia_page/project1.png" class="training-img-main" alt="Training researchers" />
+        </div>
+        <div class="training-right">
+            <div class="training-photos">
+            <img src="assets/multimedia_page/project1.png" alt="Field work" />
+            <img src="assets/multimedia_page/project1.png" alt="Research team" />
+            </div>
+            <p class="training-text">We are dedicated to training the next generation of leaders in climate change and One Health research in the Amazon and across Latin America. Through hands-on fieldwork, cutting-edge research opportunities, and comprehensive academic courses, our trainees gain the skills and expertise needed to drive meaningful change.</p>
+        </div>
+    </section>
+
+    <section class="bass-section">
+        <div class="bass-header">
+            <p class="bass-label">A DECADE OF RESEARCH AND ENGAGEMENT</p>
+            <h2 class="bass-title">Bass Connections at Duke University</h2>
+        </div>
+        <div class="bass-body">
+            <div class="bass-left">
+            <p class="bass-text">Through Duke University's Bass Connections program, our <em>Environmental Epidemiology in Latin America</em> series provides students with academic training, hands-on research experience, and opportunities to engage with communities to address real-world challenges in climate change, health, and environmental science in Latin America. These projects help bridge classroom learning with real-world impact, equipping students with the skills to lead in climate and health research while fostering meaningful community partnerships.</p>
+            <p class="bass-past-label">PAST PROJECTS:</p>
+            <ul class="bass-list">
+                <li><a href="#">Heavy Metal Contamination and Emerging Diseases (2013-2014)</a></li>
+                <li><a href="#">Infectious and Chronic Disease Risk in the Peruvian Amazon (2014-2015)</a></li>
+                <li><a href="#">Leishmaniasis Transmission in the Peruvian Andes and Amazon (2015-2016)</a></li>
+                <li><a href="#">Reducing Mercury Exposure from Artisanal Gold Mining (2016-2017)</a></li>
+                <li><a href="#">Health Impacts of an Oil Spill in the Peruvian Amazon (2017-2018)</a></li>
+                <li><a href="#">Impacts of Artisanal Gold Mining on Community Health (2018-2019)</a></li>
+                <li><a href="#">Vector-Borne Parasitic Infections in Hotspot Regions (2019-2020)</a></li>
+                <li><a href="#">Field Testing a Mercury Capture System for Artisanal Gold Mining (2021-2022)</a></li>
+                <li><a href="#">Impacts of Artisanal Gold Mining on Human and Environmental Health (2023-2024)</a></li>
+            </ul>
+            </div>
+            <div class="bass-right">
+            <img src="assets/multimedia_page/project1.png" alt="Bass Connections team" class="bass-img" />
+            <p class="bass-caption">Students meet with Ministry of Health and Ministry of Environment in Peru</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trainees-section">
+        <div class="trainees-header">
+            <p class="trainees-label">OUR TRAINEES</p>
+            <h2 class="trainees-title">Diverse Experiences in Climate Change and One Health Research</h2>
+        </div>
+
+        <!-- Trainee 1 -->
+        <div class="trainee-row">
+            <div class="trainee-quote-card">
+            <img src="assets/multimedia_page/project1.png" alt="Carolina Coombes" class="trainee-bg" />
+            <div class="trainee-quote-overlay">
+                <p class="trainee-name">Carolina Coombes Pérez, MD MSc</p>
+                <p class="trainee-role">Consultant at Duke Global Health Institute</p>
+                <p class="trainee-quote">"Up until joining the ARC team, I had only known clinical research as a way to understand infectious diseases. The ARC has broadened my perspective, introducing me to a diverse range of approaches to infectious disease research that incorporate sociodemographic and meteorological factors through a OneHealth lens. I am profoundly grateful to be part of this interdisciplinary and international team and to be constantly learning and being challenged."</p>
+            </div>
+            </div>
+            <img src="assets/multimedia_page/project1.png" alt="Field work" class="trainee-photo" />
+            <img src="assets/multimedia_page/project1.png" alt="Research team" class="trainee-photo" />
+        </div>
+
+        <!-- Trainee 2 -->
+        <div class="trainee-row">
+            <div class="trainee-quote-card">
+            <img src="assets/multimedia_page/project1.png" alt="Annika Gunderson" class="trainee-bg" />
+            <div class="trainee-quote-overlay">
+                <p class="trainee-name">Annika Gunderson, MSGH</p>
+                <p class="trainee-role">PhD Student in Epidemiology, University of North Carolina at Chapel Hill</p>
+                <p class="trainee-quote">"Working on this team has created a lot of opportunities to be a part of interesting and applicable research. I've really enjoyed getting to learn from people in a range of fields and see how different disciplines and methods come together to answer questions. Our group has been very encouraging of students to branch out and learn new skills and broaden their experiences."</p>
+            </div>
+            </div>
+            <img src="assets/multimedia_page/project1.png" alt="Field work" class="trainee-photo" />
+            <img src="assets/multimedia_page/project1.png" alt="Research" class="trainee-photo" />
+        </div>
+    </section>
+    
+    <!-- LINK Connect Banner -->
+    <section class="team-connect-banner">
+        <img src="assets/team_page/connect.gif" alt="Forest Connect" class="team-connect-banner-img">
+        <div class="team-connect-overlay"></div>
+        <div class="team-connect-content">
+            <h2 class="team-connect-title" data-i18n="team-connect-title">Join us to make a difference</h2>
+            <a href="pages/partner.html" class="team-connect-btn" data-i18n="team-connect-btn">LET'S CONNECT</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/scroll-to-top.js"></script>
+</body>
+</html>
