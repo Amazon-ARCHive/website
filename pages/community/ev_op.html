@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News - Amazon Research Consortium for Climate Change and One Health</title>
+    <title>Events & Opportunities - Amazon Research Consortium for Climate Change and One Health</title>
     <script>
       const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
       const base = document.createElement("base");
@@ -16,7 +16,7 @@
       document.head.prepend(base);
     </script>
     <script src="js/i18n.js"></script>
-    <link rel="stylesheet" href="css/pages/community/multimedia.css">
+    <link rel="stylesheet" href="css/pages/community/ev_op.css">
     <link rel="icon" href="assets/icon_web.png" type="image/png" />
 </head>
 <body>
@@ -40,14 +40,23 @@
 
       <div class="events-content"></div>
     </section>
-    <script src="js/components/events.js"></script>
 
+    <section class="events">
+      <hr class="events-divider" />
+      <h2 class="events-title">Current & Upcoming Opportunities</h2>
 
-    <section class="news-cta">
-        <div class="news-cta-placeholder">[ Background image will go here ]</div>
-        <div class="news-cta-content">
-            <h2 data-i18n="pages_news.h26" class="news-cta-title">Ready to make an impact?</h2>
-            <a data-i18n="pages_news.a2" href="pages/partner.html" class="news-cta-btn">LET'S COLLABORATE</a>
+      <div class="events-content">
+        <p class="events-event-title" style="font-style: italic; text-transform: none; color: #333; font-weight: 400;">Coming Soon</p>
+      </div>
+    </section>
+    
+    <!-- LINK Connect Banner -->
+    <section class="team-connect-banner">
+        <img src="assets/team_page/connect.gif" alt="Forest Connect" class="team-connect-banner-img">
+        <div class="team-connect-overlay"></div>
+        <div class="team-connect-content">
+            <h2 class="team-connect-title" data-i18n="team-connect-title">Join us to make a difference</h2>
+            <a href="pages/partner.html" class="team-connect-btn" data-i18n="team-connect-btn">LET'S CONNECT</a>
         </div>
     </section>
 
@@ -55,6 +64,6 @@
     <div id="footer"></div>
     <script src="js/components/footer.js"></script>
     <script src="js/components/scroll-to-top.js"></script>
-
+    <script src="js/components/events.js"></script>
 </body>
 </html>

@@ -1,0 +1,424 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* LINK Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(30, 29, 29, 0.612) 0%,
+        rgba(36, 35, 35, 0.646) 100%
+    );
+    z-index: 1;
+}
+
+.hero-text {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    z-index: 3;
+    color: #fff;
+    padding: 2.5rem 4rem;
+    margin: 0;
+    line-height: 1.2;
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    height: 160px;
+  }
+  .hero-image {
+    height: 180%;
+  }
+  .hero-text {
+    padding: 2.5rem 2rem;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* LINK TRAINING*/
+.training-section {
+  display: flex;
+  gap: 3rem;
+  padding: 5rem 6rem;
+  align-items: flex-start;
+}
+
+.training-left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.training-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(1.8rem, 2.8vw, 2.6rem);
+  color: #14505c;
+  line-height: 1.25;
+}
+
+.training-img-main {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.training-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 1rem;
+}
+
+.training-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.training-photos img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.training-text {
+  font-size: 0.93rem;
+  color: #444;
+  line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  .training-section {
+    flex-direction: column;
+    padding: 2.5rem 1.5rem;
+  }
+  .training-photos img {
+    height: 140px;
+  }
+}
+
+/* LINK BASS CONECTIONS*/
+.bass-section {
+  padding: 5rem 6rem;
+  background: #fff;
+}
+
+.bass-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.bass-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.bass-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  color: #14505c;
+}
+
+.bass-body {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.bass-left {
+  flex: 1;
+}
+
+.bass-text {
+  font-size: 0.93rem;
+  color: #444;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+}
+
+.bass-past-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.bass-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.bass-list li {
+  margin-bottom: 0.3rem;
+}
+
+.bass-list a {
+  font-size: 0.9rem;
+  color: #14505c;
+  text-decoration: underline;
+}
+
+.bass-list a:hover {
+  color: #e87722;
+}
+
+.bass-right {
+  flex: 0.9;
+}
+
+.bass-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.bass-caption {
+  font-size: 0.83rem;
+  color: #e87722;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .bass-section {
+    padding: 2.5rem 1.5rem;
+  }
+  .bass-body {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .bass-img {
+    height: 240px;
+  }
+}
+
+/* LINK BASS 2*/
+.trainees-section {
+  background: #f5f0e8;
+  padding: 5rem 6rem;
+}
+
+.trainees-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.trainees-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.trainees-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+  color: #14505c;
+}
+
+.trainee-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  margin-bottom: 0.5rem;
+}
+
+.trainee-quote-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 380px;
+}
+
+.trainee-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.45) saturate(0.6);
+}
+
+.trainee-quote-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+  color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.trainee-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.trainee-role {
+  font-size: 0.83rem;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+.trainee-quote {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.trainee-photo {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .trainees-section {
+    padding: 2.5rem 1.5rem;
+  }
+  .trainee-row {
+    grid-template-columns: 1fr;
+  }
+  .trainee-photo {
+    height: 220px;
+  }
+  .trainee-quote-card {
+    min-height: 320px;
+  }
+}
+
+/* LINK CONNECT */
+.team-connect-banner {
+    position: relative;
+    padding: 6rem 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    overflow: hidden;
+    height: 300px;
+}
+
+.team-connect-banner-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.team-connect-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.47);
+    z-index: 1;
+}
+
+.team-connect-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-connect-title {
+    font-family: "Georgia", serif;
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    font-weight: normal;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.team-connect-btn {
+    display: inline-block;
+    background-color: #002b66;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1rem 2.5rem;
+    font-size: 0.95rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    transition: background-color 0.3s ease;
+}
+
+.team-connect-btn:hover {
+    background-color: #001f4d;
+}
+
+/* Responsive banner */
+@media (max-width: 767px) {
+    .team-connect-banner {
+        padding: 4rem 1.5rem;
+        height: 200px;
+        
+    }
+    .team-connect-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    .team-connect-btn {
+        padding: 0.8rem 2rem;
+    }
+}

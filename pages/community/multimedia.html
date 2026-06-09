@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News - Amazon Research Consortium for Climate Change and One Health</title>
+    <title>Multimedia - Amazon Research Consortium for Climate Change and One Health</title>
     <script>
       const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
       const base = document.createElement("base");
@@ -23,19 +23,26 @@
     <!-- Navbar -->
     <div id="navbar"></div>
     <script src="js/components/navbar.js"></script>
-
+    
     <!-- LINK Hero Section -->
     <div class="hero-section">
       <img
-        src="assets\news_page\newsBanner.gif"
+        src="assets/multimedia_page/multimediaBanner.png"
         class="hero-image"
       />
       <div class="hero-overlay"></div>
-      <h1 class="hero-text" data-i18n="">News & Project Updates</h1>
+      <h1 class="hero-text" data-i18n="">Multimedia</h1>
     </div>
 
-    <!-- See Our Work In Action Section -->
-    <section class="work-in-action">
+    <!-- Mobile Section Tabs (only visible on mobile) -->
+    <div class="mobile-section-tabs">
+      <button class="mobile-tab-btn active" onclick="showSection('videos')">Videos</button>
+      <button class="mobile-tab-btn" onclick="showSection('news')">Projects Updates</button>
+      <button class="mobile-tab-btn" onclick="showSection('students')">Student Spotlights</button>
+    </div>
+
+    <!-- LINK VIDEOS  -->
+    <section id="section-videos" class="work-in-action">
         <div class="work-in-action-header">
             <div class="work-in-action-line"></div>
             <h2 data-i18n="pages_news.h23" class="work-in-action-title">See Our Work In Action</h2>
@@ -46,70 +53,87 @@
             <!-- Video 1 -->
             <div class="video-card">
                 <iframe
-                    class="video-embed"
-                    src="https://www.youtube-nocookie.com/embed/c6g2ILL--Rw?si=L2J5PZLmkAhNgOb6"
-                    title="Dispatch from the Field: Peruvian Amazon"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/c6g2ILL--Rw?si=L2J5PZLmkAhNgOb6"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
                 ></iframe>
             </div>
 
             <!-- Video 2 -->
             <div class="video-card">
-                <div class="video-card-placeholder">
-                    <div class="video-play-btn"></div>
-                </div>
+                <iframe
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/uTKxuOXuElk?si=Iefh9eFnqWFUem4V"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
             </div>
 
             <!-- Video 3 -->
             <div class="video-card">
-                <div class="video-card-placeholder">
-                    <div class="video-play-btn"></div>
-                </div>
+                <iframe
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/9ORzObstzTM?si=Pi6MYqFCzfOrq35O"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
             </div>
 
             <!-- Video 4 -->
             <div class="video-card">
-                <div class="video-card-placeholder">
-                    <div class="video-play-btn"></div>
-                </div>
+                <iframe
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/T7fRYQeOS18?si=leol8CMQvRmJMmRe"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
             </div>
 
             <!-- Video 5 -->
             <div class="video-card">
-                <div class="video-card-placeholder">
-                    <div class="video-play-btn"></div>
-                </div>
+                <iframe
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/aCjFSD7-DFU?si=dBfdpmTC8wSf54Cw"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
             </div>
 
             <!-- Video 6 -->
             <div class="video-card">
-                <div class="video-card-placeholder">
-                    <div class="video-play-btn"></div>
-                </div>
+                <iframe
+                  class="video-embed"
+                  src="https://www.youtube-nocookie.com/embed/Fh9fXGZsiLM?si=J3GLwU744wvQRuni"
+                  loading="lazy"
+                  allow="autoplay; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
             </div>
         </div>
     </section>
 
     </section>
 
-    <!-- News & Project Updates Section -->
-    <section id="news-section" class="project-updates-container">
-      <h2 data-i18n="index.h26" class="section-heading">News & Project Updates</h2>
+    <!-- LINK Project Updates-->
+    <section id="section-news" id="news-section" class="project-updates-container">
+      <h2 data-i18n="index.h26" class="section-heading">Project Updates</h2>
       <div class="items-layout">
         <!-- Card 1 -->
         <article class="update-item">
           <div class="update-item__image">
             <img
-              src="assets/Images-Media/news1.jpg"
+              src="assets/multimedia_page/project1.png"
               alt="ELIMINAR Malaria Project"
             />
           </div>
           <div class="update-item__content">
             <a
-              data-i18n="index.a3"
               href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
               class="update-item__title"
               >Introducing Our New Project: Effectively Linking Molecular
@@ -126,13 +150,12 @@
         <article class="update-item">
           <div class="update-item__image">
             <img
-              src="assets/Images-Media/news2.jpg"
+              src="assets/multimedia_page/project2.png"
               alt="Meteorological Forecast"
             />
           </div>
           <div class="update-item__content">
             <a
-              data-i18n="index.a4"
               href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
               class="update-item__title"
               >Contributions of Initial Conditions and Meteorological Forecast
@@ -149,13 +172,12 @@
         <article class="update-item">
           <div class="update-item__image">
             <img
-              src="assets/Images-Media/news3.jpg"
+              src="assets/multimedia_page/project3.png"
               alt="Climate Impact on Malaria Ecuador"
             />
           </div>
           <div class="update-item__content">
             <a
-              data-i18n="index.a5"
               href="https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000315"
               class="update-item__title"
               >Impact of Climate and Land Use/ Land Cover Changes on Malaria
@@ -171,13 +193,12 @@
         <article class="update-item">
           <div class="update-item__image">
             <img
-              src="assets/Images-Media/news4.jpg"
+              src="assets/multimedia_page/project4.png"
               alt="Malaria Response Study Protocol"
             />
           </div>
           <div class="update-item__content">
             <a
-              data-i18n="index.a6"
               href="https://bmjopen.bmj.com/content/14/4/e078911.info"
               class="update-item__title"
               >Study Protocol: Improving Response to Malaria in the Amazon
@@ -191,198 +212,113 @@
         </article>
     </section>
 
-        <!-- News & Project Updates Section -->
-    <section id="news-section" class="project-updates-container">
+    <!-- LINK Student Spotlights -->
+    <section id="section-students" id="news-section" class="project-updates-container">
       <h2 data-i18n="index.h26" class="section-heading">Student Spotlights: In the Field and Beyond</h2>
       <div class="items-layout">
         <!-- Card 1 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news1.jpg"
-              alt="ELIMINAR Malaria Project"
-            />
+            <img src="assets/multimedia_page/student1.png" alt="Notes from the Field: Hena Vadher MS'25" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a3"
-              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
-              class="update-item__title"
-              >Introducing Our New Project: Effectively Linking Molecular
-              Informatics and Network Analytics to Reduce Malaria
-              (ELIMINAR-Malaria)</a
-            >
-            <p data-i18n="index.p9" class="update-item__date">
-              JUNE 18, 2024 | NEW RESEARCH PROJECT
-            </p>
+            <a href="https://globalhealth.duke.edu/news/notes-field-hena-vadher-ms25" class="update-item__title">Notes from the Field: Hena Vadher MS'25</a>
+            <p class="update-item__date">September 5, 2024 | Duke Global Health Institute</p>
           </div>
         </article>
 
         <!-- Card 2 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news2.jpg"
-              alt="Meteorological Forecast"
-            />
+            <img src="assets/multimedia_page/student2.png" alt="Bridging the Science-Policy Gap" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a4"
-              href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
-              class="update-item__title"
-              >Contributions of Initial Conditions and Meteorological Forecast
-              to Subseasonal-to-Seasonal Hydrological Forecast Skill in Western
-              Tropical South America</a
-            >
-            <p data-i18n="index.p10" class="update-item__date">
-              MAY 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/bridging-science-policy-gap" class="update-item__title">Bridging the Science-Policy Gap</a>
+            <p class="update-item__date">January 23, 2019 | Duke Global Health Institute</p>
           </div>
         </article>
 
         <!-- Card 3 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news3.jpg"
-              alt="Climate Impact on Malaria Ecuador"
-            />
+            <img src="assets/multimedia_page/student3.png" alt="Exploring Health and the Environment in the Peruvian Amazon" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a5"
-              href="https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000315"
-              class="update-item__title"
-              >Impact of Climate and Land Use/ Land Cover Changes on Malaria
-              Incidence in the Ecuadorian Amazon</a
-            >
-            <p data-i18n="index.p11" class="update-item__date">
-              APRIL 19, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/exploring-health-and-environment-peruvian-amazon" class="update-item__title">Exploring Health and the Environment in the Peruvian Amazon</a>
+            <p class="update-item__date">June 2, 2018 | Duke Global Health Institute</p>
           </div>
         </article>
 
         <!-- Card 4 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news4.jpg"
-              alt="Malaria Response Study Protocol"
-            />
+            <img src="assets/multimedia_page/student4.png" alt="Multimedia Feature Showcases Student Research in Peru" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a6"
-              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
-              class="update-item__title"
-              >Study Protocol: Improving Response to Malaria in the Amazon
-              through Identification of Inter-Community Networks and Human
-              Mobility in Border Regions of Ecuador, Peru, Brazil</a
-            >
-            <p data-i18n="index.p12" class="update-item__date">
-              APRIL 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/multimedia-feature-showcases-student-research-peru" class="update-item__title">Multimedia Feature Showcases Student Research in Peru</a>
+            <p class="update-item__date">December 13, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
-        <!-- Card 4 -->
+        <!-- Card 5 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news4.jpg"
-              alt="Malaria Response Study Protocol"
-            />
+            <img src="assets/multimedia_page/student5.png" alt="Q&A with 2016 Bass Connections Team Member Justin Lana" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a6"
-              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
-              class="update-item__title"
-              >Study Protocol: Improving Response to Malaria in the Amazon
-              through Identification of Inter-Community Networks and Human
-              Mobility in Border Regions of Ecuador, Peru, Brazil</a
-            >
-            <p data-i18n="index.p12" class="update-item__date">
-              APRIL 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/qa-2016-bass-connections-team-member-justin-lana" class="update-item__title">Q&A with 2016 Bass Connections Team Member Justin Lana</a>
+            <p class="update-item__date">December 12, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
-        <!-- Card 4 -->
+        <!-- Card 6 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news4.jpg"
-              alt="Malaria Response Study Protocol"
-            />
+            <img src="assets/multimedia_page/student6.png" alt="Doctoral Scholar Sarah Diringer Applies Engineering Expertise to Human Health" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a6"
-              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
-              class="update-item__title"
-              >Study Protocol: Improving Response to Malaria in the Amazon
-              through Identification of Inter-Community Networks and Human
-              Mobility in Border Regions of Ecuador, Peru, Brazil</a
-            >
-            <p data-i18n="index.p12" class="update-item__date">
-              APRIL 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/doctoral-scholar-sarah-diringer-applies-engineering-expertise-human-health" class="update-item__title">Doctoral Scholar Sarah Diringer Applies Engineering Expertise to Human Health</a>
+            <p class="update-item__date">January 26, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
-        <!-- Card 4 -->
+        <!-- Card 7 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news4.jpg"
-              alt="Malaria Response Study Protocol"
-            />
+            <img src="assets/multimedia_page/student7.png" alt="Global Health Doctoral Scholar Presents at International Conference in Peru" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a6"
-              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
-              class="update-item__title"
-              >Study Protocol: Improving Response to Malaria in the Amazon
-              through Identification of Inter-Community Networks and Human
-              Mobility in Border Regions of Ecuador, Peru, Brazil</a
-            >
-            <p data-i18n="index.p12" class="update-item__date">
-              APRIL 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/global-health-doctoral-scholar-presents-international-conference-peru" class="update-item__title">Global Health Doctoral Scholar Presents at International Conference in Peru</a>
+            <p class="update-item__date">December 16, 2014 | Duke Global Health Institute</p>
           </div>
         </article>
 
-        <!-- Card 4 -->
+        <!-- Card 8 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img
-              src="assets/Images-Media/news4.jpg"
-              alt="Malaria Response Study Protocol"
-            />
+            <img src="assets/multimedia_page/student8.png" alt="Making Time for the Unplanned Global Health Work" />
           </div>
           <div class="update-item__content">
-            <a
-              data-i18n="index.a6"
-              href="https://bmjopen.bmj.com/content/14/4/e078911.info"
-              class="update-item__title"
-              >Study Protocol: Improving Response to Malaria in the Amazon
-              through Identification of Inter-Community Networks and Human
-              Mobility in Border Regions of Ecuador, Peru, Brazil</a
-            >
-            <p data-i18n="index.p12" class="update-item__date">
-              APRIL 15, 2024 | NEW PUBLICATION
-            </p>
+            <a href="https://globalhealth.duke.edu/news/making-time-unplanned-global-health-work" class="update-item__title">Making Time for the Unplanned Global Health Work</a>
+            <p class="update-item__date">August 6, 2013 | Duke Global Health Institute</p>
           </div>
         </article>
+    </section>
+
+    <!-- LINK Connect Banner -->
+    <section class="team-connect-banner">
+        <img src="assets/team_page/connect.gif" alt="Forest Connect" class="team-connect-banner-img">
+        <div class="team-connect-overlay"></div>
+        <div class="team-connect-content">
+            <h2 class="team-connect-title" data-i18n="team-connect-title">Join us to make a difference</h2>
+            <a href="pages/partner.html" class="team-connect-btn" data-i18n="team-connect-btn">LET'S CONNECT</a>
+        </div>
     </section>
 
     <!-- Footer -->
     <div id="footer"></div>
     <script src="js/components/footer.js"></script>
     <script src="js/components/scroll-to-top.js"></script>
-
+    <script src="js/pages/community/multimedia.js"></script>
 </body>
 </html>
