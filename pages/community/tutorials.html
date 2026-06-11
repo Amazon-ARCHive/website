@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - Amazon Research Consortium for Climate Change and One Health</title>
+    <script>
+      const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+      const base = document.createElement("base");
+      if (isLocal) {
+        base.href = "/";
+      } else {
+        const match = location.pathname.match(/^(\/[^/]+\/)/);
+        base.href = match ? match[1] : "/";
+      }
+      document.head.prepend(base);
+    </script>
+    <script src="js/i18n.js"></script>
+    <link rel="stylesheet" href="css/pages/community/tutorials.css">
+    <link rel="icon" href="assets/icon_web.png" type="image/png" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div id="navbar"></div>
+    <script src="js/components/navbar.js"></script>
+
+    <!-- ═══════════════════════════════════════
+         HERO SECTION — sin cambios
+    ════════════════════════════════════════ -->
+    <div class="hero-section">
+        <img src="assets/tutorial_page/tutorial_banner.png" class="hero-image" />
+        <div class="hero-overlay"></div>
+        <h1 class="hero-text" data-i18n="tutorials.title">Tutorials</h1>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         INTRO
+    ════════════════════════════════════════ -->
+    <section class="intro-section">
+        <div class="intro-container">
+            <p class="intro-primary" data-i18n="resources.intro_primary">
+                A core goal of CGHI is to lower the barrier for health researchers to work with climate and environmental data. These resources are designed to provide practical, hands-on guidance — from understanding data sources and conventions to using CGHI's open-source tools for data processing and analysis.
+            </p>
+            <p class="intro-secondary" data-i18n="resources.intro_secondary">
+                Resources are organized by topic and difficulty level. This page focuses on materials that are already usable now, plus a short list of recurring topic areas that often come up in CGHI work. If there is something you want to see added, <a href="contact.html" class="inline-link" data-i18n="resources.contact_link">contact us</a> to suggest topics.
+            </p>
+
+            <!-- Stat pills -->
+            <div class="intro-stats">
+                <div class="stat-pill">
+                    <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+                    <span><strong>6</strong> Resources available</span>
+                </div>
+                <div class="stat-pill">
+                    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                    <span><strong>3</strong> Topic sections</span>
+                </div>
+                <div class="stat-pill">
+                    <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                    <span><strong>2</strong> Open-source R packages</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         GETTING STARTED
+    ════════════════════════════════════════ -->
+    <section class="resources-section bg-light">
+        <div class="section-container">
+
+            <div class="section-header">
+                <div class="section-icon-wrap icon-orange">
+                    <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+                </div>
+                <div>
+                    <h2 class="section-title" data-i18n="resources.getting_started.title">Getting Started with Climate Data</h2>
+                    <p class="section-subtitle" data-i18n="resources.getting_started.subtitle">Introductory materials for health researchers who are new to working with climate and environmental data.</p>
+                </div>
+            </div>
+
+            <div class="cards-list">
+                <div class="resource-card">
+                    <div class="card-icon-col icon-orange">
+                        <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-type">
+                                <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+                                Tutorial & Methods Guide
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                                Available
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.getting_started.card1.title">
+                            Linking Hourly Climate Data to Weekly Health Outcomes: A Sri Lanka Guide
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.getting_started.card1.desc">
+                            A practical, end-to-end guide for converting hourly gridded climate data into epidemiology-ready weekly features aligned to public-health surveillance, using Sri Lanka as a worked example.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~45 min read</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> Beginner</span>
+                            <span class="meta-tag"><i class="fa-solid fa-globe" aria-hidden="true"></i> Sri Lanka</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         R PACKAGE TUTORIALS
+    ════════════════════════════════════════ -->
+    <section class="resources-section bg-white">
+        <div class="section-container">
+
+            <div class="section-header">
+                <div class="section-icon-wrap icon-blue">
+                    <i class="fa-brands fa-r-project" aria-hidden="true"></i>
+                </div>
+                <div>
+                    <h2 class="section-title" data-i18n="resources.r_tutorials.title">R Package Tutorials</h2>
+                    <p class="section-subtitle" data-i18n="resources.r_tutorials.subtitle">Hands-on walkthroughs for CGHI's open-source R packages.</p>
+                </div>
+            </div>
+
+            <!-- Package tabs -->
+            <div class="pkg-tabs" role="tablist">
+                <button class="pkg-tab active" data-filter="all" role="tab" aria-selected="true">
+                    <i class="fa-solid fa-border-all" aria-hidden="true"></i> All
+                </button>
+                <button class="pkg-tab" data-filter="weathertools" role="tab" aria-selected="false">
+                    <i class="fa-solid fa-cloud-sun-rain" aria-hidden="true"></i> weathertools
+                </button>
+                <button class="pkg-tab" data-filter="dataplane" role="tab" aria-selected="false">
+                    <i class="fa-solid fa-database" aria-hidden="true"></i> dataplane
+                </button>
+            </div>
+
+            <div class="cards-list" id="r-cards">
+
+                <!-- weathertools card 1 -->
+                <div class="resource-card" data-pkg="weathertools">
+                    <div class="card-icon-col icon-orange">
+                        <i class="fa-solid fa-temperature-half" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-vignette">
+                                <i class="fa-solid fa-book" aria-hidden="true"></i> Vignette
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Available
+                            </span>
+                            <span class="badge badge-pkg-weather">
+                                <i class="fa-solid fa-cloud-sun-rain" aria-hidden="true"></i> weathertools
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.r_tutorials.card1.title">
+                            weathertools: Deriving Heat Index and Wet-Bulb Temperature
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.r_tutorials.card1.desc">
+                            Step-by-step walkthrough of computing derived comfort and heat-stress metrics from raw temperature and humidity data using weathertools.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~30 min</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- weathertools card 2 -->
+                <div class="resource-card" data-pkg="weathertools">
+                    <div class="card-icon-col icon-blue">
+                        <i class="fa-solid fa-ruler-combined" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-vignette">
+                                <i class="fa-solid fa-book" aria-hidden="true"></i> Vignette
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Available
+                            </span>
+                            <span class="badge badge-pkg-weather">
+                                <i class="fa-solid fa-cloud-sun-rain" aria-hidden="true"></i> weathertools
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.r_tutorials.card2.title">
+                            weathertools: Unit Standardization Across Data Sources
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.r_tutorials.card2.desc">
+                            How to use weathertools' unit management functions to harmonize temperature, pressure, and wind speed data from multiple sources.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~20 min</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- dataplane card 1 -->
+                <div class="resource-card" data-pkg="dataplane">
+                    <div class="card-icon-col icon-teal">
+                        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-vignette">
+                                <i class="fa-solid fa-book" aria-hidden="true"></i> Vignette
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Available
+                            </span>
+                            <span class="badge badge-pkg-data">
+                                <i class="fa-solid fa-database" aria-hidden="true"></i> dataplane
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.r_tutorials.card3.title">
+                            dataplane: Creating Self-Describing Parquet Files
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.r_tutorials.card3.desc">
+                            How to embed data dictionaries, units, and metadata into Parquet files using dataplane so they remain self-documenting over time.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~25 min</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- dataplane card 2 -->
+                <div class="resource-card" data-pkg="dataplane">
+                    <div class="card-icon-col icon-teal">
+                        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-vignette">
+                                <i class="fa-solid fa-book" aria-hidden="true"></i> Vignette
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Available
+                            </span>
+                            <span class="badge badge-pkg-data">
+                                <i class="fa-solid fa-database" aria-hidden="true"></i> dataplane
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.r_tutorials.card4.title">
+                            dataplane: Building Multi-File Arrow Datasets
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.r_tutorials.card4.desc">
+                            Using dataplane to create and manage partitioned Arrow datasets for large-scale climate and health data.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~35 min</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /#r-cards -->
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         METHODS & APPROACHES
+    ════════════════════════════════════════ -->
+    <section class="resources-section bg-light">
+        <div class="section-container">
+
+            <div class="section-header">
+                <div class="section-icon-wrap icon-teal">
+                    <i class="fa-solid fa-flask" aria-hidden="true"></i>
+                </div>
+                <div>
+                    <h2 class="section-title" data-i18n="resources.methods.title">Methods &amp; Approaches</h2>
+                    <p class="section-subtitle" data-i18n="resources.methods.subtitle">Explainers and guidance on methodological approaches for climate-health research.</p>
+                </div>
+            </div>
+
+            <div class="cards-list">
+                <div class="resource-card">
+                    <div class="card-icon-col icon-blue">
+                        <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-badges">
+                            <span class="badge badge-orientation">
+                                <i class="fa-solid fa-compass" aria-hidden="true"></i> Orientation
+                            </span>
+                            <span class="badge badge-available">
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Available
+                            </span>
+                        </div>
+                        <a href="#" class="card-title" data-i18n="resources.methods.card1.title">
+                            Exposure Assessment for Climate-Health Studies
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <p class="card-description" data-i18n="resources.methods.card1.desc">
+                            Project pages and observatory materials show how CGHI approaches climate exposure definition in real applied settings across regions and data streams.
+                        </p>
+                        <div class="card-meta">
+                            <span class="meta-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> ~20 min</span>
+                            <span class="meta-tag"><i class="fa-solid fa-signal" aria-hidden="true"></i> All levels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         COMMON TOPIC AREAS
+    ════════════════════════════════════════ -->
+    <section class="resources-section bg-white">
+        <div class="section-container">
+
+            <div class="section-header">
+                <div class="section-icon-wrap icon-navy">
+                    <i class="fa-solid fa-tags" aria-hidden="true"></i>
+                </div>
+                <div>
+                    <h2 class="section-title" data-i18n="resources.topics.title">Common Topic Areas</h2>
+                    <p class="section-subtitle" data-i18n="resources.topics.subtitle">These are recurring themes that shape many CGHI tutorials, methods discussions, and project workflows.</p>
+                </div>
+            </div>
+
+            <div class="topics-grid">
+
+                <div class="topic-card">
+                    <div class="topic-card-header">
+                        <div class="topic-icon icon-orange">
+                            <i class="fa-solid fa-cloud-sun" aria-hidden="true"></i>
+                        </div>
+                        <span class="badge badge-topic-orient">Orientation topic</span>
+                    </div>
+                    <h3 class="topic-title" data-i18n="resources.topics.card1.title">Understanding climate data sources</h3>
+                    <p class="topic-desc" data-i18n="resources.topics.card1.desc">Choosing appropriately among stations, satellites, and reanalysis products for specific health questions.</p>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-card-header">
+                        <div class="topic-icon icon-blue">
+                            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                        </div>
+                        <span class="badge badge-topic-ref">Reference topic</span>
+                    </div>
+                    <h3 class="topic-title" data-i18n="resources.topics.card2.title">Units and data conventions</h3>
+                    <p class="topic-desc" data-i18n="resources.topics.card2.desc">Keeping temperature, precipitation, wind, and pressure units consistent across heterogeneous sources.</p>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-card-header">
+                        <div class="topic-icon icon-teal">
+                            <i class="fa-solid fa-arrows-to-dot" aria-hidden="true"></i>
+                        </div>
+                        <span class="badge badge-topic-methods">Methods topic</span>
+                    </div>
+                    <h3 class="topic-title" data-i18n="resources.topics.card3.title">Temporal and spatial alignment</h3>
+                    <p class="topic-desc" data-i18n="resources.topics.card3.desc">Matching hourly or gridded climate data to weekly, monthly, or facility-level health outcomes.</p>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-card-header">
+                        <div class="topic-icon icon-navy">
+                            <i class="fa-solid fa-window-restore" aria-hidden="true"></i>
+                        </div>
+                        <span class="badge badge-topic-methods">Methods topic</span>
+                    </div>
+                    <h3 class="topic-title" data-i18n="resources.topics.card4.title">Exposure assessment design</h3>
+                    <p class="topic-desc" data-i18n="resources.topics.card4.desc">Defining exposure windows, lags, and spatial aggregation strategies in climate-health analyses.</p>
+                </div>
+
+                <div class="topic-card topic-card--wide">
+                    <div class="topic-card-header">
+                        <div class="topic-icon icon-purple">
+                            <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                        </div>
+                        <span class="badge badge-topic-practice">Practice topic</span>
+                    </div>
+                    <h3 class="topic-title" data-i18n="resources.topics.card5.title">Reproducible climate-health workflows</h3>
+                    <p class="topic-desc" data-i18n="resources.topics.card5.desc">Organizing end-to-end data pipelines so methods, assumptions, and transformations stay transparent.</p>
+                </div>
+
+            </div><!-- /.topics-grid -->
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONNECT BANNER — sin cambios
+    ════════════════════════════════════════ -->
+    <section class="team-connect-banner">
+        <img src="assets/team_page/connect.gif" alt="Forest Connect" class="team-connect-banner-img">
+        <div class="team-connect-overlay"></div>
+        <div class="team-connect-content">
+            <h2 class="team-connect-title">Suggest a Resource</h2>
+            <p class="team-connect-body">Have a topic you'd like to see covered? Want to contribute a tutorial or vignette? We welcome suggestions and collaborations.</p>
+            <a href="pages/partner.html" class="team-connect-btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/scroll-to-top.js"></script>
+    <script src="js/pages/community/tutorials.js"></script>
+
+</body>
+</html>
