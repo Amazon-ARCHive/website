@@ -15,9 +15,9 @@ dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
 
 document.querySelectorAll('.trainee-info-icon').forEach(icon => {
   icon.addEventListener('click', function (e) {
-    e.stopPropagation(); // evita que el click se propague
+    e.stopPropagation();
     const card = this.closest('.trainee-photo-wrap');
-    // Cierra otras abiertas
+
     document.querySelectorAll('.trainee-photo-wrap.active').forEach(c => {
       if (c !== card) c.classList.remove('active');
     });
@@ -25,8 +25,28 @@ document.querySelectorAll('.trainee-info-icon').forEach(icon => {
   });
 });
 
-// Toca fuera para cerrar
+
 document.addEventListener('click', function () {
   document.querySelectorAll('.trainee-photo-wrap.active')
     .forEach(c => c.classList.remove('active'));
 });
+
+(function () {
+  function initReveal() {
+    const elements = document.querySelectorAll('.reveal');
+    if (!elements.length) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -90px 0px' });
+
+    elements.forEach((el) => observer.observe(el));
+  }
+
+  document.addEventListener('DOMContentLoaded', initReveal);
+})();

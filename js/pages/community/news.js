@@ -1,8 +1,19 @@
-const io = new IntersectionObserver(entries =>
-    entries.forEach(e => e.isIntersecting && (e.target.style.animationPlayState = 'running', io.unobserve(e.target)))
-, { threshold: 0.1 });
+(function () {
+  function initReveal() {
+    const elements = document.querySelectorAll('.reveal');
+    if (!elements.length) return;
 
-document.querySelectorAll('.news-card, .more-news-item').forEach(el => {
-    el.style.animationPlayState = 'paused';
-    io.observe(el);
-});
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -90px 0px' });
+
+    elements.forEach((el) => observer.observe(el));
+  }
+
+  document.addEventListener('DOMContentLoaded', initReveal);
+})();

@@ -239,27 +239,6 @@ body {
     letter-spacing: 0.3px;
 }
 
-/* ===== Scroll Animation ===== */
-@keyframes slideUp {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.news-card,
-.more-news-item {
-    animation-name: slideUp;
-    animation-duration: 0.8s;
-    animation-timing-function: ease;
-    animation-fill-mode: both;
-    animation-play-state: paused;
-}
-
 /* ===== Responsive ===== */
 
 @media (max-width: 768px) {
@@ -292,4 +271,19 @@ body {
     .news-card-overlay {
         background: linear-gradient(to top, rgb(12 11 11 / 100%) 15%, rgb(0 0 0 / 0%) 100%);
     }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.5s ease, transform 1.5s ease-in-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; opacity: 1; transform: none; }
 }
