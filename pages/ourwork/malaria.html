@@ -30,19 +30,19 @@
     <div class="project-container">
         
         <!-- LINK Left Sidebar -->
-        <aside class="project-sidebar">
+        <aside class="project-sidebar reveal">
             <div class="sidebar-section">
-                <div class="sidebar-label"><i class="fa-solid fa-building"></i> Funding</div>
+                <div class="sidebar-label" data-i18n="projects.funding"><i class="fa-solid fa-building"></i> Funding</div>
                 <div class="sidebar-value">National Institute of Allergy and Infectious Diseases, National Institutes of Health</div>
             </div>
 
             <div class="sidebar-section">
-                <div class="sidebar-label"><i class="fa-solid fa-calendar"></i> Date</div>
+                <div class="sidebar-label" data-i18n="projects.date"><i class="fa-solid fa-calendar"></i> Date</div>
                 <div class="sidebar-value">Sep 2021 – Aug 2026</div>
             </div>
 
             <div class="sidebar-section">
-                <div class="sidebar-label"><i class="fa-solid fa-map-marker-alt"></i> Project Site(s)</div>
+                <div class="sidebar-label" data-i18n="projects.sites"><i class="fa-solid fa-map-marker-alt"></i> Project Site(s)</div>
                 <div class="sidebar-value">
                     <ul>
                         <li>Brazil</li>
@@ -53,7 +53,7 @@
             </div>
 
             <div class="sidebar-section">
-                <div class="sidebar-label"><i class="fa-solid fa-users"></i> Collaborators</div>
+                <div class="sidebar-label" data-i18n="projects.collaborators"><i class="fa-solid fa-users"></i> Collaborators</div>
                 <div class="sidebar-value">
                     <ul>
                         <li>Universidade Federal de Minas Gerais, Brazil</li>
@@ -64,7 +64,7 @@
             </div>
 
             <div class="sidebar-section">
-                <div class="sidebar-label"><i class="fa-solid fa-link"></i> External Links</div>
+                <div class="sidebar-label" data-i18n="projects.links"><i class="fa-solid fa-link"></i> External Links</div>
                 <div class="sidebar-value">
                     <ul>
                         <li><a href="https://projectreporter.nih.gov/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-copy"></i> NIH Project Details</a></li>
@@ -74,11 +74,11 @@
         </aside>
 
         <!-- LINK Right Main Content -->
-        <main class="project-content">
+        <main class="project-content reveal">
 
             <!-- LINK Title Banner -->
             <section class="project-banner">
-                <div class="project-banner-content">
+                <div class="project-banner-content" data-i18n="projects.malaria.title">
                     <h1>Improving Response to Malaria Outbreaks in Amazon-Basin Countries</h1>
                 </div>
                 <img class="project-banner-image" src="assets\projects\malaria_page\malariaBanner.gif"/>
@@ -86,28 +86,28 @@
 
             <!-- LINK Objectives -->
             <section class="content-section">
-                <h2 class="section-title">OBJECTIVES</h2>
-                <p class="objectives-intro">
+                <h2 class="section-title" data-i18n="projects.objectives">OBJECTIVES</h2>
+                <p class="objectives-intro" data-i18n="projects.malaria.objectives.intro">
                     To improve malaria response in the Amazon by enhancing knowledge on when where, and which targeted interventions will have the greatest impact. 
                 </p>
             </section>
 
             <!-- LINK Content -->
             <section class="content-section">
-                <h2 class="section-title">RATIONALE AND ABSTRACT</h2>
-                
-                <p class="rationale-text">
+                <h2 class="section-title" data-i18n="projects.rationale_title">RATIONALE AND ABSTRACT</h2>
+
+                <p class="rationale-text" data-i18n="projects.malaria.paragraph1">
                     There is a critical need for improved malaria control—since 2011, no region in the world has experienced a larger increase in malaria than the Amazon. Several events contributed to this rise: extreme weather (i.e., El Nino), expanded resource extraction, political unrest in Venezuela, and withdrawal of the Global Fund from South America. The unprecedented malaria resurgence has been particularly high near border regions where migration and poor health care facilitate transmission. The current surveillance system has a 4-week delay in cases reported, which is completely inadequate, resulting in reactive vs. preventive intervention strategies. To respond, the team developed a Malaria Early Warning System (MEWS) with NASA support for Loreto, Peru, where over 90% of malaria cases in Peru occur. The MEWS forecasts outbreaks with >90% sensitivity and >75% specificity 8-12 weeks in advance in sub- regions (EcoRegions using unobserved component models [UCM]) and districts (via spatial Bayesian models), and fits community-based agent based models (ABMs) to evaluate behavioral factors associated with transmission. However, gaps remain: MEWS has unknown performance outside of Peru; it does not incorporate migration; forecasts are not downscaled for hotspot detection; forecasting performance is poor near border regions; and the models are not integrated across scales. 
                 </p>
 
-                <p class="rationale-text">
+                <p class="rationale-text" data-i18n="projects.malaria.paragraph2">
                     This project will significantly improve current surveillance efforts by providing both current estimates and forecasts of malaria using state-of-the-art climate, hydrology and land cover models. The MEWS is expanded by obtaining surveillance and population data from Ecuador and Brazil, and merging these with hydro-meteorological data. New EcoRegions that ignore administrative borders are defined and UCMs are applied. Spatial Bayesian models are used to estimate both district- and downscaled sub-district level malaria incidence. This proposal responds to the WHO 2016-2030 Global Technical Strategy for Malaria and the recent initiatives by the Pan American Health Organization calling for improved malaria surveillance as a core intervention to improve response to high malaria burden.
                 </p>
             </section>
 
             <!-- LINK Publication -->
             <section class="content-section">
-                <h2 class="section-title">PUBLICATIONS</h2>
+                <h2 class="section-title" data-i18n="projects.publications_title">PUBLICATIONS</h2>
                 <ul class="publications-list">
                     <li>
                         Janko MM, Araujo AL, Ascencio EJ, Guedes GR, Vasco LE, Santos RO, Damasceno CP, Medrano PG, Chacón-Uscamaita PR, Gunderson AK, O'Malley S, Kansara PH, Narvaez MB, Coombes C, Pizzitutti F, Salmon-Mulanovich G, Zaitchik BF, Mena CF, Lescano AG, Barbieri AF, Pan WK (2024). Study protocol: improving response to malaria in the Amazon through identification of inter-community networks and human mobility in border regions of Ecuador, Peru and Brazil. <em>BMJ Open</em>, 14(4), e078911. <br>
@@ -127,24 +127,26 @@
             <!-- LINK More Information (Mobile) -->
             <section class="content-section content-section--mobile-only">
                 <button type="button" class="section-toggle" id="more-info-toggle">
-                    <h2 class="section-title">MORE INFORMATION</h2>
+                    <h2 class="section-title" data-i18n="projects.more_info">MORE INFORMATION</h2>
                     <i class="fa-solid fa-chevron-down section-toggle-icon" aria-hidden="true"></i>
                 </button>
                 <div class="section-toggle-content" id="more-info-content">
                     <!-- Mobile Sidebar Content -->
                     <div class="sidebar-mobile">
                         <div class="sidebar-section">
-                            <div class="sidebar-label"><i class="fa-solid fa-building"></i> Funding</div>
+                            <div class="sidebar-label" data-i18n="projects.funding"><i class="fa-solid fa-building"></i> Funding</div>
                             <div class="sidebar-value">National Institute of Allergy and Infectious Diseases, National Institutes of Health</div>
                         </div>
 
                         <div class="sidebar-section">
-                            <div class="sidebar-label"><i class="fa-solid fa-calendar"></i> Date</div>
+                            <div class="sidebar-label" data-i18n="projects.date"><i class="fa-solid fa-calendar"></i> Date</div>
                             <div class="sidebar-value">Sep 2021 – Aug 2026</div>
                         </div>
 
                         <div class="sidebar-section">
-                            <div class="sidebar-label"><i class="fa-solid fa-map-marker-alt"></i> Project Site(s)</div>
+                            <div class="sidebar-label" data-i18n="projects.sites">
+                                <i class="fa-solid fa-map-marker-alt"></i> Project Site(s)
+                            </div>
                             <div class="sidebar-value">
                                 <ul>
                                     <li>Brazil</li>
@@ -155,7 +157,9 @@
                         </div>
 
                         <div class="sidebar-section">
-                            <div class="sidebar-label"><i class="fa-solid fa-users"></i> Collaborators</div>
+                            <div class="sidebar-label" data-i18n="projects.collaborators">
+                                <i class="fa-solid fa-users"></i> Collaborators
+                            </div>
                             <div class="sidebar-value">
                                 <ul>
                                     <li>Universidade Federal de Minas Gerais, Brazil</li>
@@ -166,7 +170,9 @@
                         </div>
 
                         <div class="sidebar-section">
-                            <div class="sidebar-label"><i class="fa-solid fa-link"></i> External Links</div>
+                            <div class="sidebar-label" data-i18n="projects.links">
+                                <i class="fa-solid fa-link"></i> External Links
+                            </div>
                             <div class="sidebar-value">
                                 <ul>
                                     <li><a href="https://projectreporter.nih.gov/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-copy"></i> NIH Project Details</a></li>
@@ -184,7 +190,7 @@
     </div>
 
     <!-- LINK Media Section -->
-    <section class="media-section">
+    <section class="media-section reveal">
         <div class="media-wrapper">
             <h2 class="media-title">MEDIA</h2>
             <div class="media-grid">
@@ -196,9 +202,9 @@
                         <div class="media-card-overlay"></div>
                         <div class="media-card-content">
                             <h3 class="media-card-title">
-                                <a class="media-card-title-link" href="https://globalhealth.duke.edu/news/traveling-work-peruvian-migrants-sometimes-find-malaria" target="_blank" rel="noopener noreferrer">Traveling for Work, Peruvian Migrants Sometimes Find Malaria</a>
+                                <a class="media-card-title-link" href="https://globalhealth.duke.edu/news/traveling-work-peruvian-migrants-sometimes-find-malaria" target="_blank" rel="noopener noreferrer" data-i18n="projects.malaria.media.card1.title">Traveling for Work, Peruvian Migrants Sometimes Find Malaria</a>
                             </h3>
-                            <div class="media-card-meta">December 27, 2023 | Duke Global Health Institute</div>
+                            <div class="media-card-meta" data-i18n="projects.malaria.media.card1.meta">December 27, 2023 | Duke Global Health Institute</div>
                         </div>
                     </div>
                 </div>
@@ -210,9 +216,9 @@
                         <div class="media-card-overlay"></div>
                         <div class="media-card-content">
                             <h3 class="media-card-title">
-                                <a class="media-card-title-link" href="https://globalhealth.duke.edu/student-showcases/understanding-community-connectivity-improve-malaria-surveillance-and-control" target="_blank" rel="noopener noreferrer">Understanding community connectivity to improve malaria surveillance and control in the Amazon</a>
+                                <a class="media-card-title-link" href="https://globalhealth.duke.edu/student-showcases/understanding-community-connectivity-improve-malaria-surveillance-and-control" target="_blank" rel="noopener noreferrer" data-i18n="projects.malaria.media.card2.title">Understanding community connectivity to improve malaria surveillance and control in the Amazon</a>
                             </h3>
-                            <div class="media-card-meta">2023 | Duke Global Health Institute</div>
+                            <div class="media-card-meta" data-i18n="projects.malaria.media.card2.meta">2023 | Duke Global Health Institute</div>
                         </div>
                     </div>
                 </div>

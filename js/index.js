@@ -1,6 +1,3 @@
-/* ==============================
-   Hero Carousel – 3 slides
-   ============================== */
 (function () {
   const heroTrack = document.getElementById('heroCarousel');
   if (!heroTrack) return;
@@ -29,9 +26,6 @@
   startHeroAutoplay();
 })();
 
-/* ==============================
-   Data Hub – Dashboard Spotlight
-   ============================== */
 document.addEventListener('DOMContentLoaded', () => {
   const tabsContainer = document.getElementById('dataTabs');
   if (!tabsContainer) return;
@@ -107,7 +101,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let activeIndex = 0;
 
-  // Función helper para resolver claves de traducción
   function t(key) {
     return window.i18n?.t?.(key) || key;
   }
@@ -117,24 +110,18 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderDashboard(d) {
-    // Get the preview-top bar element
     const previewTopEl = previewEl.querySelector('.data-preview-top');
     
-    // Set gradient color to the top bar (separator)
     if (previewTopEl) {
       previewTopEl.style.background = `linear-gradient(90deg, ${d.gradFrom}, ${d.gradTo})`;
     }
     
-    // Set image as background directly on preview
     previewEl.style.backgroundImage = `url('${d.image}')`;
     
-    // Clear icon and chart
     iconEl.className = 'data-preview-icon';
     iconEl.style.display = 'none';
     labelEl.style.display = 'none';
     chartEl.innerHTML = '';
-    
-    // Resolver las claves de traducción
     badgeEl.textContent = t(d.badge);
     titleEl.textContent = t(d.title);
     descEl.textContent = t(d.desc);
@@ -172,9 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   renderDashboard(dashboards[0]);
 
-  // Re-aplicar traducciones cuando el idioma cambia
   document.addEventListener('i18n:changed', () => {
-    // Actualizar los tabs
     dashboards.forEach((d, i) => {
       const btn = tabsContainer.querySelectorAll('.data-tab')[i];
       if (btn) {
@@ -182,14 +167,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (span) span.textContent = t(d.tabLabel);
       }
     });
-    // Actualizar el contenido del dashboard activo
     renderDashboard(dashboards[activeIndex]);
   });
 });
 
-/* ==============================
-   Flip Cards – Mission Section
-   ============================== */
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.flip-card').forEach(card => {
     card.addEventListener('click', () => {
@@ -203,3 +184,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+(function () {
+  function initReveal() {
+    const elements = document.querySelectorAll('.reveal');
+    if (!elements.length) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -90px 0px' });
+
+    elements.forEach((el) => observer.observe(el));
+  }
+
+  document.addEventListener('DOMContentLoaded', initReveal);
+})();

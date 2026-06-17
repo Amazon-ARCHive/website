@@ -13,7 +13,7 @@ body {
 
 /* Team Hero and Values Wrapper - Unified Gradient */
 .team-hero-values-wrapper {
-    background: linear-gradient(180deg, #d2d1d1b2 0%, #ffffff 100%);
+    background: linear-gradient(180deg, #e6e6e6ae 0%, #ffffff 100%);
 }
 
 /* LINK HERO */
@@ -48,7 +48,6 @@ body {
     margin-bottom: 1.8rem;
     letter-spacing: -0.015em;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
-    animation: fadeInUp 0.8s ease;
 }
 
 .team-hero-description {
@@ -56,13 +55,11 @@ body {
     color: #060606;
     line-height: 1.85;
     max-width: 500px;
-    animation: fadeInUp 0.8s ease 0.2s backwards;
 }
 
 .team-hero-image-wrapper {
     display: flex;
     justify-content: center;
-    animation: fadeInUp 0.8s ease 0.3s backwards;
 }
 
 .team-hero-image {
@@ -70,7 +67,6 @@ body {
     height: auto;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(14, 122, 110, 0.2);
     border-radius: 8px;
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .team-hero-image:hover {
@@ -446,3 +442,19 @@ body {
         padding: 0.8rem 2rem;
     }
 }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.5s ease, transform 1.5s ease-in-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; opacity: 1; transform: none; }
+}
+
