@@ -1,31 +1,19 @@
-document.addEventListener('DOMContentLoaded', function() {
-    const valueCards = document.querySelectorAll('.team-value-card');
-    
-    // Initialize collapsed state on load
-    function initCollapsed() {
-        if (window.innerWidth <= 767) {
-            valueCards.forEach(card => {
-                card.classList.add('collapsed');
-            });
-        } else {
-            valueCards.forEach(card => {
-                card.classList.remove('collapsed');
-            });
+(function () {
+  function initReveal() {
+    const elements = document.querySelectorAll('.reveal');
+    if (!elements.length) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
         }
-    }
-    
-    // Add click event listeners for toggling
-    valueCards.forEach(card => {
-        card.addEventListener('click', function() {
-            if (window.innerWidth <= 767) {
-                this.classList.toggle('collapsed');
-            }
-        });
-    });
-    
-    // Initialize on page load
-    initCollapsed();
-    
-    // Re-initialize on window resize
-    window.addEventListener('resize', initCollapsed);
-});
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -90px 0px' });
+
+    elements.forEach((el) => observer.observe(el));
+  }
+
+  document.addEventListener('DOMContentLoaded', initReveal);
+})();
