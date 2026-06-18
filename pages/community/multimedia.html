@@ -31,21 +31,21 @@
         class="hero-image"
       />
       <div class="hero-overlay"></div>
-      <h1 class="hero-text" data-i18n="">Multimedia</h1>
+      <h1 class="hero-text" data-i18n="multimedia.title">Multimedia</h1>
     </div>
 
     <!-- Mobile Section Tabs (only visible on mobile) -->
     <div class="mobile-section-tabs">
-      <button class="mobile-tab-btn active" onclick="showSection('videos')">Videos</button>
-      <button class="mobile-tab-btn" onclick="showSection('news')">Projects Updates</button>
-      <button class="mobile-tab-btn" onclick="showSection('students')">Student Spotlights</button>
+      <button class="mobile-tab-btn active" onclick="showSection('videos')" data-i18n="multimedia.videos">Videos</button>
+      <button class="mobile-tab-btn" onclick="showSection('news')" data-i18n="multimedia.news">Projects Updates</button>
+      <button class="mobile-tab-btn" onclick="showSection('students')" data-i18n="multimedia.students">Student Spotlights</button>
     </div>
 
     <!-- LINK VIDEOS  -->
-    <section id="section-videos" class="work-in-action">
+    <section id="section-videos" class="work-in-action reveal">
         <div class="work-in-action-header">
             <div class="work-in-action-line"></div>
-            <h2 data-i18n="pages_news.h23" class="work-in-action-title">See Our Work In Action</h2>
+            <h2 data-i18n="multimedia.videos_section" class="work-in-action-title">See Our Work In Action</h2>
             <div class="work-in-action-line"></div>
         </div>
 
@@ -121,8 +121,8 @@
     </section>
 
     <!-- LINK Project Updates-->
-    <section id="section-news" id="news-section" class="project-updates-container">
-      <h2 data-i18n="index.h26" class="section-heading">Project Updates</h2>
+    <section id="section-news" id="news-section" class="project-updates-container reveal">
+      <h2 data-i18n="multimedia.news_section" class="section-heading">Project Updates</h2>
       <div class="items-layout">
         <!-- Card 1 -->
         <article class="update-item">
@@ -135,12 +135,12 @@
           <div class="update-item__content">
             <a
               href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
-              class="update-item__title"
+              class="update-item__title" data-i18n="multimedia.project1"
               >Introducing Our New Project: Effectively Linking Molecular
               Informatics and Network Analytics to Reduce Malaria
               (ELIMINAR-Malaria)</a
             >
-            <p data-i18n="index.p9" class="update-item__date">
+            <p data-i18n="multimedia.project1.date" class="update-item__date">
               JUNE 18, 2024 | NEW RESEARCH PROJECT
             </p>
           </div>
@@ -158,11 +158,12 @@
             <a
               href="https://journals.ametsoc.org/view/journals/hydr/25/5/JHM-D-23-0064.1.xml"
               class="update-item__title"
+              data-i18n="multimedia.project2"
               >Contributions of Initial Conditions and Meteorological Forecast
               to Subseasonal-to-Seasonal Hydrological Forecast Skill in Western
               Tropical South America</a
             >
-            <p data-i18n="index.p10" class="update-item__date">
+            <p data-i18n="multimedia.project2.date" class="update-item__date">
               MAY 15, 2024 | NEW PUBLICATION
             </p>
           </div>
@@ -180,10 +181,11 @@
             <a
               href="https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000315"
               class="update-item__title"
+              data-i18n="multimedia.project3"
               >Impact of Climate and Land Use/ Land Cover Changes on Malaria
               Incidence in the Ecuadorian Amazon</a
             >
-            <p data-i18n="index.p11" class="update-item__date">
+            <p data-i18n="multimedia.project3.date" class="update-item__date">
               APRIL 19, 2024 | NEW PUBLICATION
             </p>
           </div>
@@ -201,11 +203,12 @@
             <a
               href="https://bmjopen.bmj.com/content/14/4/e078911.info"
               class="update-item__title"
+              data-i18n="multimedia.project4"
               >Study Protocol: Improving Response to Malaria in the Amazon
               through Identification of Inter-Community Networks and Human
               Mobility in Border Regions of Ecuador, Peru, Brazil</a
             >
-            <p data-i18n="index.p12" class="update-item__date">
+            <p data-i18n="multimedia.project4.date" class="update-item__date">
               APRIL 15, 2024 | NEW PUBLICATION
             </p>
           </div>
@@ -213,17 +216,17 @@
     </section>
 
     <!-- LINK Student Spotlights -->
-    <section id="section-students" id="news-section" class="project-updates-container">
-      <h2 data-i18n="index.h26" class="section-heading">Student Spotlights: In the Field and Beyond</h2>
+    <section id="section-students" id="news-section" class="project-updates-container reveal">
+      <h2 data-i18n="multimedia.students.section" class="section-heading">Student Spotlights: In the Field and Beyond</h2>
       <div class="items-layout">
         <!-- Card 1 -->
         <article class="update-item">
           <div class="update-item__image">
-            <img src="assets/multimedia_page/student1.png" alt="Notes from the Field: Hena Vadher MS'25" />
+            <img src="assets/multimedia_page/student1.png"/>
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/notes-field-hena-vadher-ms25" class="update-item__title">Notes from the Field: Hena Vadher MS'25</a>
-            <p class="update-item__date">September 5, 2024 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/notes-field-hena-vadher-ms25" class="update-item__title" data-i18n="multimedia.student1">Notes from the Field: Hena Vadher MS'25</a>
+            <p class="update-item__date" data-i18n="multimedia.student1.date">September 5, 2024 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -233,8 +236,8 @@
             <img src="assets/multimedia_page/student2.png" alt="Bridging the Science-Policy Gap" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/bridging-science-policy-gap" class="update-item__title">Bridging the Science-Policy Gap</a>
-            <p class="update-item__date">January 23, 2019 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/bridging-science-policy-gap" class="update-item__title" data-i18n="multimedia.student2">Bridging the Science-Policy Gap</a>
+            <p class="update-item__date" data-i18n="multimedia.student2.date">January 23, 2019 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -244,8 +247,8 @@
             <img src="assets/multimedia_page/student3.png" alt="Exploring Health and the Environment in the Peruvian Amazon" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/exploring-health-and-environment-peruvian-amazon" class="update-item__title">Exploring Health and the Environment in the Peruvian Amazon</a>
-            <p class="update-item__date">June 2, 2018 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/exploring-health-and-environment-peruvian-amazon" class="update-item__title" data-i18n="multimedia.student3">Exploring Health and the Environment in the Peruvian Amazon</a>
+            <p class="update-item__date" data-i18n="multimedia.student3.date">June 2, 2018 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -255,8 +258,8 @@
             <img src="assets/multimedia_page/student4.png" alt="Multimedia Feature Showcases Student Research in Peru" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/multimedia-feature-showcases-student-research-peru" class="update-item__title">Multimedia Feature Showcases Student Research in Peru</a>
-            <p class="update-item__date">December 13, 2016 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/multimedia-feature-showcases-student-research-peru" class="update-item__title" data-i18n="multimedia.student4">Multimedia Feature Showcases Student Research in Peru</a>
+            <p class="update-item__date" data-i18n="multimedia.student4.date">December 13, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -266,8 +269,8 @@
             <img src="assets/multimedia_page/student5.png" alt="Q&A with 2016 Bass Connections Team Member Justin Lana" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/qa-2016-bass-connections-team-member-justin-lana" class="update-item__title">Q&A with 2016 Bass Connections Team Member Justin Lana</a>
-            <p class="update-item__date">December 12, 2016 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/qa-2016-bass-connections-team-member-justin-lana" class="update-item__title" data-i18n="multimedia.student5">Q&A with 2016 Bass Connections Team Member Justin Lana</a>
+            <p class="update-item__date" data-i18n="multimedia.student5.date">December 12, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -277,8 +280,8 @@
             <img src="assets/multimedia_page/student6.png" alt="Doctoral Scholar Sarah Diringer Applies Engineering Expertise to Human Health" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/doctoral-scholar-sarah-diringer-applies-engineering-expertise-human-health" class="update-item__title">Doctoral Scholar Sarah Diringer Applies Engineering Expertise to Human Health</a>
-            <p class="update-item__date">January 26, 2016 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/doctoral-scholar-sarah-diringer-applies-engineering-expertise-human-health" class="update-item__title" data-i18n="multimedia.student6">Doctoral Scholar Sarah Diringer Applies Engineering Expertise to Human Health</a>
+            <p class="update-item__date" data-i18n="multimedia.student6.date">January 26, 2016 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -288,8 +291,8 @@
             <img src="assets/multimedia_page/student7.png" alt="Global Health Doctoral Scholar Presents at International Conference in Peru" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/global-health-doctoral-scholar-presents-international-conference-peru" class="update-item__title">Global Health Doctoral Scholar Presents at International Conference in Peru</a>
-            <p class="update-item__date">December 16, 2014 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/global-health-doctoral-scholar-presents-international-conference-peru" class="update-item__title" data-i18n="multimedia.student7">Global Health Doctoral Scholar Presents at International Conference in Peru</a>
+            <p class="update-item__date" data-i18n="multimedia.student7.date">December 16, 2014 | Duke Global Health Institute</p>
           </div>
         </article>
 
@@ -299,8 +302,8 @@
             <img src="assets/multimedia_page/student8.png" alt="Making Time for the Unplanned Global Health Work" />
           </div>
           <div class="update-item__content">
-            <a href="https://globalhealth.duke.edu/news/making-time-unplanned-global-health-work" class="update-item__title">Making Time for the Unplanned Global Health Work</a>
-            <p class="update-item__date">August 6, 2013 | Duke Global Health Institute</p>
+            <a href="https://globalhealth.duke.edu/news/making-time-unplanned-global-health-work" class="update-item__title" data-i18n="multimedia.student8">Making Time for the Unplanned Global Health Work</a>
+            <p class="update-item__date" data-i18n="multimedia.student8.date">August 6, 2013 | Duke Global Health Institute</p>
           </div>
         </article>
     </section>
