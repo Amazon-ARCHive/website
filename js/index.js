@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'dashboard.desc1',
       image: 'assets/main_page/dashboard1.jpg',
       gradFrom: '#962323', gradTo: '#a93226',
-      link: 'https://usfq.shinyapps.io/Malaria_Ecuador/'
+      link: 'https://usfq.shinyapps.io/mews_peru/'
     },
     {
       icon: 'fa-solid fa-map',
