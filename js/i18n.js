@@ -23,17 +23,16 @@
   let currentLang  = DEFAULT_LANG;
   let translations = {};
 
-  // ── Detectar idioma inicial ──────────────────────────────────────────────
   function detectLang() {
     // 1. ¿El usuario ya eligió antes?
     const saved = localStorage.getItem('i18n_lang');
     if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
 
-    // 2. Siempre inglés por defecto (no detectar idioma del navegador)
+    // 2. Siempre inglés por defecto
     return DEFAULT_LANG;
   }
 
-  // ── Cargar JSON de traducciones ──────────────────────────────────────────
+  // Cargar JSON de traducciones
   async function loadTranslations(lang) {
     const url = `${LOCALES_BASE}/${lang}.json`;
     console.log('[i18n] Intentando cargar:', url);
@@ -53,31 +52,26 @@
     }
   }
 
-  // ── Resolver clave (ej: "pages_ourwork_malaria.h11") ────────────────────
+  // Resolver clave (ej: "data-i18n" o "data-i18n-placeholder") a su traducción
   function resolve(key, depth = 0) {
-    // Prevenir loops infinitos en referencias circulares
+
     if (depth > 10) {
-      console.warn(`[i18n] Referencia circular detectada para: ${key}`);
       return key;
     }
 
     // Buscar la clave directamente
     if (translations[key] !== undefined) {
       const val = translations[key];
-      // Si el valor es una string que parece ser una referencia a otra clave,
-      // intentar resolver recursivamente
       if (typeof val === 'string' && val.includes('.') && !val.includes('&') && !val.includes(' ')) {
         const resolved = resolve(val, depth + 1);
-        // Si se resuelve a algo diferente que el mismo valor, usar lo resuelto
         if (resolved !== val) return resolved;
       }
       return val;
     }
 
-    // Navegar la estructura de objetos (para claves con puntos)
+    // Navegar la estructura de objetos
     const nested = key.split('.').reduce((obj, k) => obj?.[k], translations);
     if (nested !== undefined && nested !== null) {
-      // Aplicar la misma lógica de referencias recursivas
       if (typeof nested === 'string' && nested.includes('.') && !nested.includes('&') && !nested.includes(' ')) {
         const resolved = resolve(nested, depth + 1);
         if (resolved !== nested) return resolved;
@@ -88,10 +82,8 @@
     return null;
   }
 
-  // ── Aplicar traducciones al DOM ──────────────────────────────────────────
+  // ── Aplicar traducciones al DOM
   function applyTranslations() {
-    console.log('[i18n] Aplicando traducciones para idioma:', currentLang);
-    // Texto de elementos
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       const val = resolve(key);
@@ -99,7 +91,6 @@
         if (el.children.length === 0) {
           el.textContent = val;
         } else {
-          // Preservar hijos (iconos, <strong>, etc.), solo reemplaza texto
           const textNode = [...el.childNodes].find(
             n => n.nodeType === Node.TEXT_NODE && n.textContent.trim()
           );
@@ -121,15 +112,10 @@
     document.querySelectorAll('[data-lang]').forEach(btn => {
       btn.classList.toggle('i18n-active', btn.getAttribute('data-lang') === currentLang);
     });
-
-    // Actualizar lang del documento (SEO + accesibilidad)
     document.documentElement.lang = currentLang;
-
-    // Evento para scripts externos que necesiten reaccionar
     document.dispatchEvent(new CustomEvent('i18n:changed', { detail: { lang: currentLang } }));
   }
 
-  // ── Cambiar idioma (API pública) ─────────────────────────────────────────
   async function setLang(lang) {
     if (!SUPPORTED_LANGS.includes(lang)) {
       console.warn(`[i18n] Idioma no soportado: ${lang}`);
@@ -141,12 +127,11 @@
     applyTranslations();
   }
 
-  // ── Re-aplicar sin recargar (útil para componentes cargados dinámicamente)
   function reapply() {
     applyTranslations();
   }
 
-  // ── Inicializar ──────────────────────────────────────────────────────────
+  // Inicializar
   async function init() {
     console.log('[i18n] Inicializando sistema de traducciones...');
     const lang = detectLang();
@@ -162,7 +147,6 @@
     });
   }
 
-  // ── API pública ──────────────────────────────────────────────────────────
   window.i18n = {
     setLang,
     reapply,
