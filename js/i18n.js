@@ -177,3 +177,7 @@
     init();
   }
 })();
+
+function getTranslation(obj, path) {
+    return path.split('.').reduce((o, i) => (o ? o[i] : null), obj);
+}
