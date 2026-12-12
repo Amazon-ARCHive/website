@@ -898,13 +898,14 @@ body {
 /* Contact Info Cards Grid */
 .contact-info-cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(260px, 340px));
   gap: 1.5rem;
+  justify-content: center;
 }
 
 .info-card {
   background: rgba(255, 255, 255, 0.644);
-  padding: 1.8rem 1.5rem;
+  padding: 1.25rem 1.25rem;
   border-radius: 12px;
   text-align: center;
   transition: all 0.3s ease;
@@ -919,7 +920,7 @@ body {
 }
 
 .info-card__icon {
-  font-size: 2rem;
+  font-size: 1.6rem;
   color: #012169;
   margin-bottom: 0.4rem;
   width: 100%;
@@ -965,12 +966,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   background: linear-gradient(135deg, #012169 0%, #012169 100%);
   color: white;
   border-radius: 50%;
-  font-size: 1.2rem;
+  font-size: 1rem;
   transition: all 0.3s ease;
   text-decoration: none;
 }
@@ -1001,12 +1002,13 @@ body {
   }
 
   .contact-info-cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(240px, 340px);
+    justify-content: center;
     gap: 1rem;
   }
 
   .info-card {
-    padding: 1.5rem 1rem;
+    padding: 1.2rem 1rem;
   }
   
   .info-card__icon {
