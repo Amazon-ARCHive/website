@@ -13,12 +13,11 @@
   "navbar-item4": "Colabora con nosotros",
   "navbar-item5": "Buscar",
   "navbar-itemMobiel1": "Buscar",
-
   "pag1": "MAIN.HTML",
   "hero-title1": "Consorcio de Investigación del Amazonas",
   "hero-span1": "para",
   "hero-span2": "el Cambio Climático y Una Sola Salud",
-  "hero-cta1": "NUESTROS PORYECTOS",
+  "hero-cta1": "NUESTROS PROYECTOS",
   "hero-title2": "Visualizando Datos",
   "hero-span3": "para",
   "hero-span4": "una Amazonía Libre de Malaria",
@@ -84,7 +83,6 @@
   "connect-phone": "Llámanos",
   "connect-email": "Escríbenos",
   "connect-social": "Síguenos",
-
   "pag2": "ABOUT.HTML",
   "about.title": "Sobre Nosotros",
   "album_title_1": "Quiénes Somos",
@@ -114,7 +112,6 @@
   "commitment.card2.text": "Estamos comprometidos con brindar importantes oportunidades de formación y recursos a investigadores jóvenes de procedencias tradicionalmente subrepresentadas, con el objetivo de construir una sólida red de científicos amazónicos especializados en clima y salud. Apoyamos el desarrollo de científicos jóvenes y fomentamos colaboraciones Norte-Sur y Sur-Sur, vitales para una comprensión integral de los desafíos regionales.",
   "commitment.card3.title": "AMPLIFICANDO LAS VOCES DE LAS COMUNIDADES EN RIESGO",
   "commitment.card3.text": "Estamos comprometidos con amplificar las voces de las comunidades en riesgo fomentando alianzas que les otorguen protagonismo en la configuración de la investigación que refleje sus prioridades. Al trabajar de manera colaborativa, garantizamos que nuestra investigación y soluciones estén arraigadas en la realidad de quienes están en la primera línea de los desafíos climáticos y de salud, promoviendo un camino colaborativo con tomadores de decisiones e investigadores por igual.",
-  
   "pag3": "TEAM.HTML",
   "team-hero-title": "En el ARC, nuestro equipo es el corazón de todo lo que hacemos.",
   "team-hero-description": "Compuesto por un dedicado grupo de expertos, investigadores emergentes y socios estratégicos, trabajamos juntos para abordar algunos de los desafíos ambientales y de salud más urgentes en la Amazonía y más allá.",
@@ -139,7 +136,6 @@
   "team-grid-title2": "Investigadores",
   "team-connect-title": "Únete a nosotros para marcar la diferencia",
   "team-connect-btn": "CONÉCTATE CON NOSOTROS",
-
   "pag4": "OURWORK.HTML",
   "work.title": "Construimos para el futuro",
   "map.title": "Dónde trabajamos",
@@ -169,7 +165,6 @@
   "advancing.card3.title": "El Estado de Emergencia de Perú finaliza: avanzando en políticas y acciones sobre la exposición al mercurio",
   "advancing.card3.text": "Abogando por intervenciones inmediatas y acción política, incluyendo programas de educación y nutrición, para combatir la exposición al mercurio en Madre de Dios.",
   "btn.readmore": "LEER MÁS",
-
   "Projects_General": "BARRA LATERAL IZQUIERDA",
   "projects.funding": " Financiamiento",
   "projects.date": " Fecha",
@@ -182,7 +177,6 @@
   "projects.media_title": "MEDIOS",
   "projects.more_info": "MÁS INFORMACIÓN",
   "projects.rationale": "JUSTIFICACIÓN",
-  
   "pag5": "SISTEMA.HTML",
   "projects.sistema.objectives_desc": "El objetivo principal de este proyecto es desarrollar un Sistema Informado por Satélite para Apoyar la Eliminación de la Malaria en las Américas (SISTEMA) que permita realizar una detección temprana y mejorada de nuevos casos de malaria, mejorando así el momento oportuno y el despliegue espacial de las intervenciones contra la malaria y acelerando el progreso hacia su eliminación.",
   "projects.sistema.objectives_list_intro": "Los objetivos específicos son:",
@@ -197,7 +191,6 @@
   "projects.sistema.media.card1.meta": "21 de junio de 2023 | NASA Earth Science Applied Sciences",
   "projects.sistema.media.card2.title": "Predicción de brotes de malaria con satélites de la NASA",
   "projects.sistema.media.card2.meta": "13 de septiembre de 2017 | NASA Goddard",
-
   "pag6": "MALARIA.HTML",
   "projects.malaria.title": "Mejorando la Respuesta a los Brotes de Malaria en los Países de la Cuenca Amazónica",
   "projects.malaria.objectives.intro": "Mejorar la respuesta a la malaria en la Amazonía ampliando el conocimiento sobre cuándo, dónde y qué intervenciones focalizadas tendrán el mayor impacto.",
@@ -207,16 +200,13 @@
   "projects.malaria.media.card1.meta": "27 de diciembre de 2023 | Duke Global Health Institute",
   "projects.malaria.media.card2.title": "Comprendiendo la conectividad comunitaria para mejorar la vigilancia y el control de la malaria en la Amazonía",
   "projects.malaria.media.card2.meta": "2023 | Duke Global Health Institute",
-
   "pag7": "ACERCAR.HTML",
   "projects.acercar.objectives.intro": "El objetivo principal de este proyecto es proporcionar datos entomológicos y epidemiológicos clave que puedan orientar las campañas de eliminación de la malaria en Panamá. Este proyecto propone realizar investigación fundamental sobre el estado actual de la epidemiología de la malaria en Panamá, enfocándose en los nuevos vectores de malaria en el este de Panamá (es decir, el Darién). Este proyecto se llevará a cabo en colaboración entre la Universidad de Duke y el Instituto de Investigaciones Científicas y Servicios de Alta Tecnología de Panamá (INDICASAT-AIP). Obtendremos apoyo técnico adicional de la Iniciativa Clinton de Acceso a la Salud (CHAI) y del Ministerio de Salud de Panamá. Aprovechamos un estudio existente financiado por la NASA para apoyar los programas de eliminación de la malaria en Panamá y Honduras, con la intención de extender eventualmente este apoyo al control de la malaria en toda Centroamérica y el Caribe.",
   "projects.acercar.rationale.text": "Panamá se unió a la Iniciativa Regional de Eliminación de la Malaria (RMEI) en 2017, siendo uno de los ocho países de Centroamérica y el Caribe; en ese momento, solo se reportaron 689 casos de malaria en Panamá y la eliminación parecía inminente. Desde que se unió a la RMEI, la malaria ha resurgido como un importante problema de salud pública, con más de 7000 casos reportados en 2022, un aumento de 14 veces respecto a 2018. No existen explicaciones definitivas sobre por qué se ha producido este aumento. Las hipótesis van desde un mayor número de pruebas, la interrupción de los servicios de salud relacionada con la pandemia, problemas en la cadena de suministro, hasta tensiones entre las prioridades internacionales y nacionales para establecer estrategias de control. Sin embargo, también existen varios factores epidemiológicos que se han pasado por alto; por ejemplo, hay evidencia que sugiere que el Anopheles darlingi se ha expandido hacia el Darién desde Colombia, un vector de malaria mucho más eficaz que las especies autóctonas como An. albimanus y An. punctipennis. Además, desde 2010 se ha producido un cambio importante en la migración internacional a través de Panamá: el número total de migrantes que cruzan el Tapón del Darién comenzó a aumentar alrededor de 2014, pero para 2016, el porcentaje de migrantes provenientes de países endémicos de malaria aumentó de alrededor del 15-20% a más del 75%. Esto se agravó en 2021 y 2022, cuando el número de migrantes saltó inesperadamente a superar los 10 mil por mes, con más del 90% proveniente de países endémicos de malaria. Desde un punto de vista epidemiológico, existen muchas repercusiones potenciales: introducción de nuevas cepas de malaria, aumento de la población en riesgo capaz de transmitir la enfermedad, extensión de los períodos de transmisión, aumento del hábitat para los vectores de malaria, incremento de la migración interna en la que panameños venden productos a los migrantes, entre otras. Aún no se ha evaluado el impacto de la migración en las comunidades panameñas donde la malaria es endémica. La ecología de la malaria parece haber cambiado fundamentalmente en Panamá, lo que podría indicar que las intervenciones de control previamente exitosas han reducido su impacto. Dado que actualmente se están movilizando recursos para un renovado impulso hacia la eliminación, es imperativo evaluar los posibles desafíos relacionados con el comportamiento de los vectores, la resistencia a insecticidas, la sensibilidad del diagnóstico de malaria y la respuesta al tratamiento.",
   "projects.acercar.media.card1.title": "Notas desde el campo: Hena Vadher MS'25",
   "projects.acercar.media.card1.meta": "5 de septiembre de 2024 | Duke Global Health Institute",
-
   "pag8": "ELIMINAR.HTML",
   "projects.eliminar.objectives.intro": "ELIMINAR Malaria está motivado por la necesidad de comprender cómo el clima y el cambio ambiental moldean la movilidad humana, y cómo la movilidad humana moldea la difusión de la malaria. Por ejemplo, la migración laboral temporal en la Amazonía está impulsada por la falta de oportunidades económicas de las personas o su falta de acceso al sector financiero formal. Para mitigar el riesgo financiero, las personas viajan entre comunidades donde tienen vínculos socioeconómicos, laborales o relacionales para trabajar en una variedad de oficios vinculados al medio ambiente, como la tala, la minería o la pesca. Sin embargo, las personas que trabajan en estos entornos tienen un mayor riesgo de contraer malaria y, cuando se infectan, a menudo llevan la infección a sus hogares, provocando brotes locales. Como resultado, la relación entre el medio ambiente y la transmisión está inextricablemente vinculada al movimiento humano. Por lo tanto, para prevenir los brotes, es necesario comprender 1) cuándo, dónde y cómo los cambios ambientales influyen en la movilidad humana; 2) los vínculos sociales y de redes comunitarias que conectan a las personas con los entornos donde ocurren estos cambios ambientales, y 3) cómo la movilidad humana conduce a la movilidad del parásito de la malaria. Este proyecto desarrollará nuevos instrumentos de encuesta y herramientas estadísticas para comenzar a responder estas preguntas, vinculando datos hidrometeorológicos, de uso y cambio de uso del suelo, de movilidad comunitaria y genómicos de la malaria, con el fin de comprender cómo el cambio ambiental influye en la movilidad y cómo esta, a su vez, influye en la difusión del parásito.",
-
   "pag9": "STUDENTS.HTML",
   "training.title": "Formando a la Próxima Generación de Investigadores",
   "training.description": "Estamos comprometidos con la formación de la próxima generación de líderes visionarios en investigación sobre el clima y One Health, dedicados a generar un impacto duradero en toda América Latina. A través de programas de capacitación integrales y alianzas con instituciones globales líderes, dotamos a investigadores y profesionales de las herramientas que necesitan para impulsar el cambio y la innovación.",
@@ -256,7 +246,6 @@
   "students.trainee5.quote": "\"Trabajar con ARC ha sido una experiencia transformadora. He vivido muchas primeras veces, desde conocer las enfermedades transmitidas por vectores, el enfoque One Health y la investigación sobre el cambio climático, hasta realizar trabajo de campo en Perú, Ecuador y Panamá, y ver cómo las colaboraciones a nivel local, regional e internacional pueden generar un cambio significativo y escalable. Ha sido un honor trabajar con un equipo tan informado, apasionado y diverso, comprometido con mejorar los resultados de salud en esta región con poca financiación, buscando activamente oportunidades de colaboración con comunidades en riesgo e investigadores de grupos subrepresentados. Estoy profundamente agradecida de poder contribuir a este importante trabajo.\"",
   "students.trainee6.role": "Estudiante de doctorado en la Universidad Johns Hopkins",
   "students.trainee6.quote": "\"Las capacitaciones de ARC han sido una valiosa oportunidad para fortalecer y desarrollar nuevas habilidades en modelación climática e hidrológica, sistemas de alerta temprana y modelos basados en agentes para enfermedades infecciosas. Mi experiencia con modelos como el Sistema de Asimilación de Datos Terrestres de la NASA ha sido especialmente útil, ya que la capacitación me enseñó sobre la coherencia entre la hidrología, el clima y los sistemas de alerta temprana. Además, la formación multidisciplinaria me ayudó a comprender la importancia de crear un sistema de alerta temprana de malaria para apoyar a los Ministerios de Salud en toda la cuenca del Amazonas.\"",
-
   "pag10": "NEWS.HTML",
   "news.hero": "Noticias y Actualizaciones del Proyecto",
   "news.featured": "Noticias Destacadas",
@@ -285,7 +274,6 @@
   "news.more7_meta": "28 DE MAYO DE 2020 | DUKE TODAY",
   "news.more8": "Van puerta por puerta en la Amazonía para descubrir por qué la gente se enferma",
   "news.more8_meta": "19 DE MAYO DE 2015 | NPR",
-
   "pag11": "EVENTS.HTML",
   "events.title": "Eventos y Oportunidades",
   "events.upcoming": "Próximos Eventos",
@@ -304,17 +292,34 @@
       "about": "Esta serie está diseñada para facilitar las conversaciones entre los productores de evidencia y los consumidores / usuarios / demandantes de evidencia sobre qué intervenciones de MAPE han tenido (o no) impactos positivos en el medio ambiente y los medios de vida. Quienes investigan o documentan pueden compartir su evidencia y escuchar a los usuarios, incluidas las agencias, sobre qué evidencia informaría útilmente las acciones.",
       "schedule": "Viernes de octubre y noviembre, 9:00-10:30 AM EST (Traducción en tiempo real disponible para inglés y español)",
       "sessions": {
-        "0": { "date": "11 de Octubre", "topic": "Introducción: Objetivos de la evidencia, tipología y ejemplos" },
-        "1": { "date": "18 de Octubre", "topic": "Evidencia sobre tecnología a nivel de minero: Retortas y Gravimétrica" },
-        "2": { "date": "25 de Octubre", "topic": "Evidencia sobre tecnología de otros actores: Venta de mineral a plantas" },
-        "3": { "date": "1 de Noviembre", "topic": "Evidencia sobre instituciones: Formalización y para relaves" },
-        "4": { "date": "8 de Noviembre", "topic": "Evidencia sobre mercados: Cadenas de suministro y medios de vida" },
-        "5": { "date": "15 de Noviembre", "topic": "Evidencia sobre resultados: Visión de Una Salud (One Health) sobre los impactos" }
+        "0": {
+          "date": "11 de Octubre",
+          "topic": "Introducción: Objetivos de la evidencia, tipología y ejemplos"
+        },
+        "1": {
+          "date": "18 de Octubre",
+          "topic": "Evidencia sobre tecnología a nivel de minero: Retortas y Gravimétrica"
+        },
+        "2": {
+          "date": "25 de Octubre",
+          "topic": "Evidencia sobre tecnología de otros actores: Venta de mineral a plantas"
+        },
+        "3": {
+          "date": "1 de Noviembre",
+          "topic": "Evidencia sobre instituciones: Formalización y para relaves"
+        },
+        "4": {
+          "date": "8 de Noviembre",
+          "topic": "Evidencia sobre mercados: Cadenas de suministro y medios de vida"
+        },
+        "5": {
+          "date": "15 de Noviembre",
+          "topic": "Evidencia sobre resultados: Visión de Una Salud (One Health) sobre los impactos"
+        }
       },
       "importance": "La minería artesanal y de pequeña escala (MAPE) (de roca dura o blanda) es un empleador importante en los países de ingresos bajos y medianos, pero también la principal fuente de mercurio antropogénico que el Convenio de Minamata busca reducir o eliminar. Se ha producido muy poca evidencia rigurosa sobre el (no) impacto para aprender de una historia heterogénea con algunas formas de éxito. Necesitamos aprender más sobre las condiciones bajo las cuales las intervenciones han funcionado (o no). Nuestro objetivo es aumentar el intercambio, la discusión y la nueva generación de evidencia sobre la MAPE. No conocemos el destino de todas las intervenciones pasadas, pero nuestro objetivo es facilitar el aprendizaje sobre ellas compartiendo más detalles y discutiendo qué cambios podrían funcionar mejor. Si bien no estamos seguros de qué próximas intervenciones funcionarán en cada situación, creemos que el financiamiento para nuevas intervenciones debería evitar enfoques que no han funcionado hasta la fecha y que el aprendizaje puede acelerarse y aumentarse incluyendo financiamiento para la documentación."
     }
   },
-
   "pag12": "MULTIMEDIA.HTML",
   "multimedia.title": "Multimedia",
   "multimedia.videos": "Videos",
@@ -347,7 +352,6 @@
   "multimedia.student7.date": "16 de Diciembre de 2014 | Instituto de Salud Global de Duke",
   "multimedia.student8": "Haciendo Tiempo para el Trabajo de Salud Global No Planificado",
   "multimedia.student8.date": "6 de Agosto de 2013 | Instituto de Salud Global de Duke",
-
   "pag14": "PARTNER.HTML",
   "partner.title": "Nuestros socios y patrocinadores",
   "partner.section.label": "ÚNETE AL ÉXITO",
