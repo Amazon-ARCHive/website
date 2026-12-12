@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const infoItems = document.querySelectorAll('.album-info-item');
 
     const imagePaths = [
-        'assets/about_page/Album1.png',
+        'assets/about_page/Album1.jpg',
         'assets/about_page/Album2.png',
         'assets/about_page/Album3.jpg',
         'assets/about_page/Album4.png'
